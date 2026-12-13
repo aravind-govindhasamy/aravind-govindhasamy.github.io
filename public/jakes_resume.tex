@@ -1,0 +1,222 @@
+%-------------------------
+% Resume in Latex - Jake's Resume Template
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+% Customized for: Aravind Govindhasamy
+%------------------------
+
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.65in}
+\addtolength{\evensidemargin}{-0.65in}
+\addtolength{\textwidth}{1.3in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-6pt}\scshape\raggedright\normalsize
+}{}{0em}{}[\color{black}\titlerule \vspace{-7pt}]
+
+% Ensure generated PDF is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-3pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-3pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-8pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-8pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-8pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}, itemsep=0pt, topsep=1pt]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.2in, itemsep=0pt, topsep=1pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-6pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\LARGE \scshape Aravind Govindhasamy} \\ \vspace{1pt}
+    \textbf{\large Full Stack Developer $\vert$ IoT \& RFID Systems} \\ \vspace{2pt}
+    \small +91 9361621891 | \href{mailto:aravindapg06@gmail.com}{\underline{aravindapg06@gmail.com}} | 
+    \href{https://aravind-govindhasamy.github.io}{\underline{aravind-govindhasamy.github.io}} |
+    \href{https://linkedin.com/in/aravind-govindhasamy}{\underline{linkedin.com/in/aravind-govindhasamy}} |
+    \href{https://github.com/aravind-govindhasamy}{\underline{github.com/aravind-govindhasamy}} \\
+    \small Coimbatore, Tamil Nadu, India
+\end{center}
+
+
+%-----------PROFESSIONAL SUMMARY-----------
+\section{Professional Summary}
+ \begin{itemize}[leftmargin=0.15in, label={}, itemsep=0pt, topsep=1pt]
+    \small{\item{
+     Full Stack Developer with 4 years of hands-on production experience building backend services, web applications, and systems that connect software with hardware. Strongest in Python, FastAPI, Node.js, C\#/.NET, React, SQL, Linux, MQTT, RFID, and Frappe/ERPNext. Currently building cloud IoT features at \textbf{Semicon Media}; previously developed campus systems at \textbf{PSGR Krishnammal College} and spent 2.5 years integrating RFID readers and kiosks with ILMS platforms at \textbf{2CQR Automation}. Learns through building, testing, debugging, and iterating until the complete system works reliably.
+    }}
+ \end{itemize}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {PSG College of Arts \& Science}{Coimbatore, India}
+      {Ph.D. in Computer Science (Part-Time) -- Research area: RFID-enabled systems}{2026 -- Present}
+    \resumeSubheading
+      {Sri Ramakrishna Mission Vidyalaya College of Arts and Science}{Coimbatore, India}
+      {Master of Computer Applications (MCA) -- First Class with Distinction (CGPA: 8.0 / 10)}{2022 -- 2024}
+    \resumeSubheading
+      {Sri Ramakrishna Mission Vidyalaya College of Arts and Science}{Coimbatore, India}
+      {Bachelor of Science in Computer Science (B.Sc CS) -- First Class (CGPA: 7.46 / 10)}{2019 -- 2022}
+  \resumeSubHeadingListEnd
+
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}, itemsep=0pt, topsep=1pt]
+    \small{\item{
+     \textbf{Backend}{: Python, FastAPI, Node.js, C\#/.NET, REST APIs} \\
+     \textbf{Frontend}{: React, TypeScript} \\
+     \textbf{Data \& Systems}{: PostgreSQL, MySQL, Linux, Git} \\
+     \textbf{IoT \& Integration}{: MQTT, RFID, SIP2, Frappe/ERPNext}
+    }}
+ \end{itemize}
+
+
+%-----------EXPERIENCE-----------
+\section{Professional Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Full Stack Developer}{Dec 2025 -- Present}
+      {Semicon Media Pvt Ltd (circuitdigest.cloud)}{Coimbatore, India}
+      \resumeItemListStart
+        \resumeItem{Build and maintain \textbf{Circuit Digest Cloud}, covering device provisioning, MQTT telemetry, dashboard APIs, and event-based alerts.}
+        \resumeItem{Develop asynchronous services with \textbf{FastAPI, PostgreSQL (Supabase), and MQTT} for sensor ingestion and device-facing APIs.}
+        \resumeItem{Built \textbf{GeoLinker} GPS tracking features including polygon geofencing, route history, and live React maps.}
+        \resumeItem{Integrated \textbf{computer vision APIs} for ANPR, helmet, object, and face detection alongside WebRTC video streaming.}
+        \resumeItem{Implemented \textbf{Razorpay webhooks}, \textbf{Airtel M2M SIM} lifecycle workflows, and Google Home OAuth integration.}
+        \resumeItem{Deploy and maintain the platform on \textbf{DigitalOcean} with GitHub Actions CI/CD and Sentry monitoring.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {ERP Assistant Programmer \& Systems Engineer}{Oct 2024 -- Nov 2025}
+      {PSGR Krishnammal College for Women}{Coimbatore, India}
+      \resumeItemListStart
+        \resumeItem{Built and deployed an \textbf{RFID smart campus gate system} with synchronized camera snapshots for day-to-day student and staff access.}
+        \resumeItem{Developed a shared \textbf{ID Card Tagging Module} supporting HF, UHF, and QR credentials with duplicate detection and audit history.}
+        \resumeItem{Expanded \textbf{GLPI IT Asset Management} coverage across \textbf{1,800+ physical endpoints} using FusionInventory auto-discovery.}
+        \resumeItem{Administered the college's \textbf{Open Journal Systems (OJS)} portal and supported its submission, peer-review, and publishing workflows.}
+        \resumeItem{Built SQL reports and scheduled daily summaries for movement and asset data used by college leadership.}
+        \resumeItem{Mentored and guided \textbf{two batches of PG final-year interns} (around 8 students) through their internship projects.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Software Developer -- IoT, RFID \& Enterprise Systems (2.5 Years)}{May 2022 -- Oct 2024}
+      {2CQR Automation Private Limited}{Coimbatore, India}
+      \resumeItemListStart
+        \resumeItem{Built, deployed, and supported RFID library and enterprise software across \textbf{20+ university client sites}.}
+        \resumeItem{Connected RFID gates and kiosks with \textbf{INFLIBNET SOUL, KOHA, AutoLib, and eGranthalaya} through database and SIP2 integrations.}
+        \resumeItem{Developed \textbf{iSmartShelf and Smart Return DropBox} systems using H002/H003 readers, ISO 28560 data models, optical sensors, and Razorpay payments.}
+        \resumeItem{Improved self-service borrow/return kiosks with anti-cloning checks, thermal printing, email notifications, and more reliable offline transaction handling.}
+        \resumeItem{Built and maintained retail ERP and attendance features using \textbf{Node.js/Express, IIS WebAPI, and SQL}, including bulk imports and query tuning.}
+        \resumeItem{Diagnosed and resolved \textbf{150+ production issues} involving byte-level UID/CSN conversion, RS-232 timeouts, SQL deadlocks, and offline synchronization.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Selected Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{FastAPI Supabase Starter} | \emph{FastAPI, Supabase, PostgreSQL RLS, React, Stripe, Razorpay, MCP}}{Oct 2026 -- Present}
+          \resumeItemListStart
+            \resumeItem{Built and launched a SaaS starter kit (starter.budeglobal.in) where every request runs as the user under \textbf{Postgres RLS}; 36 API tests in CI.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{BUDE RFID Inventory Platform} | \emph{ERPNext, Frappe, Flutter, Dart, Python, RFID, Barcode}}{Jun 2026 -- Present}
+          \resumeItemListStart
+            \resumeItem{Building warehouse inventory software that connects ERPNext/Frappe with a Flutter application for handheld RFID and barcode scanning, stock counts, transfers, and offline queueing.}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Daily Tech News Buddy} | \emph{Next.js, TypeScript, Gemini API}}{Apr 2026 -- Present}
+          \resumeItemListStart
+            \resumeItem{Built and self-hosted a web application that fetches and summarizes daily technology news using the Gemini API.}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+
+%-----------HACKATHONS & HONORS-----------
+\section{Hackathons \& Competitions}
+ \begin{itemize}[leftmargin=0.15in, label={}, itemsep=0pt, topsep=1pt]
+    \small{\item{
+     \textbf{Inter-College Coding Hackathon (2nd Place / Runner-Up)}{: Built rapid full-stack prototype under tight deadlines at Sri Ramakrishna Mission Vidyalaya College of Arts and Science (2023).} \\
+     \textbf{Inter-College PyGame Development Hackathon}{: Designed and implemented interactive real-time game architecture using Python and PyGame, competing against regional engineering colleges (2021, 2022).}
+    }}
+ \end{itemize}
+
+
+%-----------CERTIFICATIONS-----------
+\section{Certifications}
+ \begin{itemize}[leftmargin=0.15in, label={}, itemsep=0pt, topsep=1pt]
+    \small{\item{
+     \textbf{National Cadet Corps (NCC) 'B' \& 'C' Certificates} -- NCC India (2019 -- 2022) \\
+     \textbf{Azure IoT Hub: Telemetry \& Stream Analytics} -- Coursera (2025) \\
+     \textbf{Programming Using Python} -- HCL GUVI (2022)
+    }}
+ \end{itemize}
+
+%-------------------------------------------
+\end{document}

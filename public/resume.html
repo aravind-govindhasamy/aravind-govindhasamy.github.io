@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aravind Govindhasamy - Full Stack Developer Resume</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Latin+Modern+Roman:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap');
+
+    @page {
+      size: letter;
+      margin: 0.28in 0.42in;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Latin Modern Roman', 'EB Garamond', 'Times New Roman', Times, serif;
+      color: #000000;
+      background-color: #f3f4f6;
+      line-height: 1.22;
+      font-size: 9.8pt;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      width: 8.5in;
+      min-height: 11in;
+      margin: 20px auto;
+      padding: 0.28in 0.42in;
+      background: #ffffff;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    }
+
+    @media print {
+      body {
+        background: transparent;
+      }
+      .page {
+        width: 100%;
+        min-height: auto;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+      }
+      .page-break {
+        page-break-after: always;
+        break-after: page;
+      }
+      .no-print {
+        display: none !important;
+      }
+    }
+
+    /* Print toolbar */
+    .print-bar {
+      max-width: 8.5in;
+      margin: 16px auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #111827;
+      color: #ffffff;
+      padding: 10px 18px;
+      border-radius: 6px;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 13px;
+    }
+    .print-btn {
+      background: #2563eb;
+      color: #ffffff;
+      border: none;
+      padding: 6px 14px;
+      font-weight: 600;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 12px;
+    }
+    .print-btn:hover {
+      background: #1d4ed8;
+    }
+
+    /* Header */
+    .header {
+      text-align: center;
+      margin-bottom: 4pt;
+    }
+    .name {
+      font-size: 19.5pt;
+      font-weight: 700;
+      font-variant: small-caps;
+      letter-spacing: 0.5px;
+      line-height: 1.1;
+      margin-bottom: 2pt;
+    }
+    .sub-title {
+      font-size: 10.5pt;
+      font-weight: 700;
+      margin-bottom: 2pt;
+    }
+    .contact-line {
+      font-size: 8.8pt;
+      color: #000000;
+      line-height: 1.25;
+    }
+    .contact-line a {
+      color: #000000;
+      text-decoration: underline;
+    }
+
+    /* Section Styling */
+    .section {
+      margin-top: 3.5pt;
+      margin-bottom: 1pt;
+    }
+    .section-title {
+      font-size: 9.8pt;
+      font-weight: 700;
+      font-variant: small-caps;
+      text-transform: lowercase;
+      letter-spacing: 0.5px;
+      border-bottom: 1px solid #000000;
+      padding-bottom: 1pt;
+      margin-bottom: 1.5pt;
+    }
+
+    /* Technical Skills */
+    .skills-list {
+      list-style: none;
+      font-size: 8.4pt;
+      margin-left: 0.12in;
+      line-height: 1.18;
+    }
+    .skills-list li {
+      margin-bottom: 0.7pt;
+    }
+    .skills-list strong {
+      font-weight: 700;
+    }
+
+    /* Experience / Projects subheadings */
+    .subheading-list {
+      list-style: none;
+      margin-left: 0.12in;
+    }
+    .subheading {
+      margin-top: 1pt;
+      margin-bottom: 1.5pt;
+    }
+    .subheading-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      width: 100%;
+    }
+    .subheading-left {
+      font-weight: 700;
+      font-size: 9.1pt;
+    }
+    .subheading-right {
+      font-size: 8.4pt;
+      font-weight: 400;
+      text-align: right;
+    }
+    .subheading-italic {
+      font-style: italic;
+      font-size: 8.4pt;
+    }
+
+    /* Bullets */
+    ul.item-list {
+      margin-left: 0.22in;
+      margin-top: 1pt;
+      margin-bottom: 1.5pt;
+    }
+    ul.item-list li {
+      font-size: 8.35pt;
+      margin-bottom: 0.7pt;
+      line-height: 1.16;
+      text-align: justify;
+    }
+    ul.item-list li strong {
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="print-bar no-print">
+    <div>
+      <strong>Aravind Govindhasamy — Resume</strong> —
+      <span style="opacity: 0.85;">One-page print layout with an Overleaf-compatible source</span>
+    </div>
+    <div style="display: flex; gap: 10px; align-items: center;">
+      <a href="jakes_resume.tex" download="jakes_resume.tex" style="color: #60a5fa; text-decoration: underline;">Download .tex for Overleaf</a>
+      <button class="print-btn" onclick="window.print()">🖨️ Print / Save to PDF</button>
+    </div>
+  </div>
+
+  <!-- ONE-PAGE RESUME -->
+  <div class="page">
+    <header class="header">
+      <div class="name">Aravind Govindhasamy</div>
+      <div class="sub-title">Full Stack Developer | IoT & RFID Systems</div>
+      <div class="contact-line">
+        +91 9361621891 | 
+        <a href="mailto:aravindapg06@gmail.com">aravindapg06@gmail.com</a> | 
+        <a href="https://aravind-govindhasamy.github.io" target="_blank">aravind-govindhasamy.github.io</a> | 
+        <a href="https://linkedin.com/in/aravind-govindhasamy" target="_blank">linkedin.com/in/aravind-govindhasamy</a> | 
+        <a href="https://github.com/aravind-govindhasamy" target="_blank">github.com/aravind-govindhasamy</a> <br>
+        Coimbatore, Tamil Nadu, India
+      </div>
+    </header>
+
+    <!-- PROFESSIONAL SUMMARY -->
+    <div class="section">
+      <div class="section-title">Professional Summary</div>
+      <p style="font-size: 8.4pt; line-height: 1.16; text-align: justify; margin-left: 0.12in;">
+        Full Stack Developer with 4 years of hands-on production experience building backend services, web applications, and systems that connect software with hardware. Strongest in Python, FastAPI, Node.js, C#/.NET, React, SQL, Linux, MQTT, RFID, and Frappe/ERPNext. Currently building cloud IoT features at <strong>Semicon Media</strong>; previously developed campus systems at <strong>PSGR Krishnammal College</strong> and spent 2.5 years integrating RFID readers and kiosks with ILMS platforms at <strong>2CQR Automation</strong>. Learns through building, testing, debugging, and iterating until the complete system works reliably.
+      </p>
+    </div>
+
+    <!-- EDUCATION -->
+    <div class="section">
+      <div class="section-title">Education</div>
+      <div class="subheading-list">
+        <div class="subheading">
+          <div class="subheading-row">
+            <span class="subheading-left">PSG College of Arts &amp; Science</span>
+            <span class="subheading-right">Coimbatore, India</span>
+          </div>
+          <div class="subheading-row">
+            <span class="subheading-italic">Ph.D. in Computer Science (Part-Time) -- Research area: RFID-enabled systems</span>
+            <span class="subheading-italic">2026 -- Present</span>
+          </div>
+        </div>
+
+        <div class="subheading">
+          <div class="subheading-row">
+            <span class="subheading-left">Sri Ramakrishna Mission Vidyalaya College of Arts and Science</span>
+            <span class="subheading-right">Coimbatore, India</span>
+          </div>
+          <div class="subheading-row">
+            <span class="subheading-italic">Master of Computer Applications (MCA) -- First Class with Distinction (CGPA: 8.0 / 10)</span>
+            <span class="subheading-italic">2022 -- 2024</span>
+          </div>
+        </div>
+
+        <div class="subheading">
+          <div class="subheading-row">
+            <span class="subheading-left">Sri Ramakrishna Mission Vidyalaya College of Arts and Science</span>
+            <span class="subheading-right">Coimbatore, India</span>
+          </div>
+          <div class="subheading-row">
+            <span class="subheading-italic">Bachelor of Science in Computer Science (B.Sc CS) -- First Class (CGPA: 7.46 / 10)</span>
+            <span class="subheading-italic">2019 -- 2022</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- TECHNICAL SKILLS -->
+    <div class="section">
+      <div class="section-title">Technical Skills</div>
+      <ul class="skills-list">
+        <li><strong>Backend:</strong> Python, FastAPI, Node.js, C#/.NET, REST APIs</li>
+        <li><strong>Frontend:</strong> React, TypeScript</li>
+        <li><strong>Data & Systems:</strong> PostgreSQL, MySQL, Linux, Git</li>
+        <li><strong>IoT & Integration:</strong> MQTT, RFID, SIP2, Frappe/ERPNext</li>
+      </ul>
+    </div>
+
+    <!-- PROFESSIONAL EXPERIENCE -->
+    <div class="section">
+      <div class="section-title">Professional Experience</div>
+      <div class="subheading-list">
+
+        <!-- Job 1 -->
+        <div class="subheading">
+          <div class="subheading-row">
+            <span class="subheading-left">Full Stack Developer</span>
+            <span class="subheading-right">Dec 2025 -- Present</span>
+          </div>
+          <div class="subheading-row">
+            <span class="subheading-italic">Semicon Media Pvt Ltd (circuitdigest.cloud)</span>
+            <span class="subheading-italic">Coimbatore, India</span>
+          </div>
+          <ul class="item-list">
+            <li>Build and maintain <strong>Circuit Digest Cloud</strong>, covering device provisioning, MQTT telemetry, dashboard APIs, and event-based alerts.</li>
+            <li>Develop asynchronous services with <strong>FastAPI, PostgreSQL (Supabase), and MQTT</strong> for sensor ingestion and device-facing APIs.</li>
+            <li>Built <strong>GeoLinker</strong> GPS tracking features including polygon geofencing, route history, and live React maps.</li>
+            <li>Integrated <strong>computer vision APIs</strong> for ANPR, helmet, object, and face detection alongside WebRTC video streaming.</li>
+            <li>Implemented <strong>Razorpay webhooks</strong>, <strong>Airtel M2M SIM</strong> lifecycle workflows, and Google Home OAuth integration.</li>
+            <li>Deploy and maintain the platform on <strong>DigitalOcean</strong> with GitHub Actions CI/CD and Sentry monitoring.</li>
+          </ul>
+        </div>
+
+        <!-- Job 2 -->
+        <div class="subheading">
+          <div class="subheading-row">
+            <span class="subheading-left">ERP Assistant Programmer & Systems Engineer</span>
+            <span class="subheading-right">Oct 2024 -- Nov 2025</span>
+          </div>
+          <div class="subheading-row">
+            <span class="subheading-italic">PSGR Krishnammal College for Women</span>
+            <span class="subheading-italic">Coimbatore, India</span>
+          </div>
+          <ul class="item-list">
+            <li>Built and deployed an <strong>RFID smart campus gate system</strong> with synchronized camera snapshots for day-to-day student and staff access.</li>
+            <li>Developed a shared <strong>ID Card Tagging Module</strong> supporting HF, UHF, and QR credentials with duplicate detection and audit history.</li>
+            <li>Expanded <strong>GLPI IT Asset Management</strong> coverage across <strong>1,800+ physical endpoints</strong> using FusionInventory auto-discovery.</li>
+            <li>Administered the college's <strong>Open Journal Systems (OJS)</strong> portal and supported its submission, peer-review, and publishing workflows.</li>
+            <li>Built SQL reports and scheduled daily summaries for movement and asset data used by college leadership.</li>
+            <li>Mentored and guided <strong>two batches of PG final-year interns</strong> (around 8 students) through their internship projects.</li>
+          </ul>
+        </div>
+
+        <!-- Job 3: 2CQR Automation (2.5 Years) -->
+        <div class="subheading">
+          <div class="subheading-row">
+            <span class="subheading-left">Software Developer -- IoT, RFID & Enterprise Systems (2.5 Years)</span>
+            <span class="subheading-right">May 2022 -- Oct 2024</span>
+          </div>
+          <div class="subheading-row">
+            <span class="subheading-italic">2CQR Automation Private Limited</span>
+            <span class="subheading-italic">Coimbatore, India</span>
+          </div>
+          <ul class="item-list">
+            <li>Built, deployed, and supported RFID library and enterprise software across <strong>20+ university client sites</strong>.</li>
+            <li>Connected RFID gates and kiosks with <strong>INFLIBNET SOUL, KOHA, AutoLib, and eGranthalaya</strong> through database and SIP2 integrations.</li>
+            <li>Developed <strong>iSmartShelf and Smart Return DropBox</strong> systems using H002/H003 readers, ISO 28560 data models, optical sensors, and Razorpay payments.</li>
+            <li>Improved self-service borrow/return kiosks with anti-cloning checks, thermal printing, email notifications, and more reliable offline transaction handling.</li>
+            <li>Built and maintained retail ERP and attendance features using <strong>Node.js/Express, IIS WebAPI, and SQL</strong>, including bulk imports and query tuning.</li>
+            <li>Diagnosed and resolved <strong>150+ production issues</strong> involving byte-level UID/CSN conversion, RS-232 timeouts, SQL deadlocks, and offline synchronization.</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- SELECTED HIGH-IMPACT PROJECTS -->
+    <div class="section">
+      <div class="section-title">Selected Projects</div>
+      <div class="subheading-list">
+
+        <div class="subheading">
+          <div class="subheading-row">
+            <span class="subheading-left">FastAPI Supabase Starter <span style="font-weight: 400; font-style: italic;">| FastAPI, Supabase, PostgreSQL RLS, React, Stripe, Razorpay, MCP</span></span>
+            <span class="subheading-right">Oct 2026 -- Present</span>
+          </div>
+          <ul class="item-list">
+            <li>Built and launched a SaaS starter kit (starter.budeglobal.in) where every request runs as the user under <strong>Postgres RLS</strong>; 36 API tests in CI.</li>
+          </ul>
+        </div>
+
+        <div class="subheading">
+          <div class="subheading-row">
+            <span class="subheading-left">BUDE RFID Inventory Platform <span style="font-weight: 400; font-style: italic;">| ERPNext, Frappe, Flutter, Dart, Python, RFID, Barcode</span></span>
+            <span class="subheading-right">Jun 2026 -- Present</span>
+          </div>
+          <ul class="item-list">
+            <li>Building warehouse inventory software that connects ERPNext/Frappe with a Flutter application for handheld RFID and barcode scanning, stock counts, transfers, and offline queueing.</li>
+          </ul>
+        </div>
+
+        <div class="subheading">
+          <div class="subheading-row">
+            <span class="subheading-left">Daily Tech News Buddy <span style="font-weight: 400; font-style: italic;">| Next.js, TypeScript, Gemini API</span></span>
+            <span class="subheading-right">Apr 2026 -- Present</span>
+          </div>
+          <ul class="item-list">
+            <li>Built and self-hosted a web application that fetches and summarizes daily technology news using the Gemini API.</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- HACKATHONS & COMPETITIONS -->
+    <div class="section">
+      <div class="section-title">Hackathons & Competitions</div>
+      <ul class="skills-list">
+        <li><strong>Inter-College Coding Hackathon (2nd Place / Runner-Up):</strong> Built rapid full-stack prototype under tight deadlines at Sri Ramakrishna Mission Vidyalaya College of Arts and Science (2023).</li>
+        <li><strong>Inter-College PyGame Development Hackathon:</strong> Designed and implemented interactive real-time game architecture using Python and PyGame, competing against regional engineering colleges (2021, 2022).</li>
+      </ul>
+    </div>
+
+    <!-- CERTIFICATIONS -->
+    <div class="section">
+      <div class="section-title">Certifications</div>
+      <ul class="skills-list">
+        <li><strong>National Cadet Corps (NCC) 'B' & 'C' Certificates</strong> -- NCC India (2019 -- 2022)</li>
+        <li><strong>Azure IoT Hub: Telemetry & Stream Analytics</strong> -- Coursera (2025)</li>
+        <li><strong>Programming Using Python</strong> -- HCL GUVI (2022)</li>
+      </ul>
+    </div>
+
+  </div>
+
+</body>
+</html>

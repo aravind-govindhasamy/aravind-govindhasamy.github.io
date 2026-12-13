@@ -1,0 +1,62 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+.yarn/install-state.gz
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# local env files
+.env*.local
+.env
+.env.*
+!.env.example
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# python
+__pycache__/
+*.py[cod]
+.content-collections
+
+# job email automation (keep contacts and logs private)
+send_jobs.py
+send_iotready.py
+send_curated_50.py
+curated_50*
+companies*.csv
+sent_emails.log
+career_portals.md
+email_template*.html
+job_openings_100*
+
+
+
+# private: anniversary blog post and video project (local only)
+content/one-evening-walk-at-a-time.mdx
+public/blog/one-evening-walk-at-a-time/
+our-timeline/
