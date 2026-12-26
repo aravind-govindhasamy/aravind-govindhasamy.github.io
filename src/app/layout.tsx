@@ -1,4 +1,5 @@
 import { MotionProvider } from "@/components/motion-provider";
+import { LinkAnalytics } from "@/components/link-analytics";
 import Navbar from "@/components/navbar";
 import { SiteFooter, SiteHeader } from "@/components/site-chrome";
 import { ThemeProvider } from "@/components/theme-provider";
@@ -139,7 +140,10 @@ export default function RootLayout({
           </MotionProvider>
         </ThemeProvider>
         {process.env.NODE_ENV === "production" && (process.env.NEXT_PUBLIC_GA_ID || "G-35LGEDHBKB") && (
-          <GoogleAnalytics gaId={process.env.NEXT_PUBLIC_GA_ID || "G-35LGEDHBKB"} />
+          <>
+            <GoogleAnalytics gaId={process.env.NEXT_PUBLIC_GA_ID || "G-35LGEDHBKB"} />
+            <LinkAnalytics />
+          </>
         )}
       </body>
     </html>
