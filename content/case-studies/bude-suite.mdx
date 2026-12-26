@@ -5,7 +5,7 @@ publishedAt: "2026-10-06"
 period: "Oct 2025 – Present"
 role: "Sole developer: four Flutter apps, the Frappe API layer, the pilot server"
 stack: ["Flutter", "Dart", "Riverpod", "Hive", "Frappe / ERPNext 16", "Python", "Kotlin"]
-image: "/projects/bude-rfid-inventory.webp"
+image: "/projects/bude-suite.webp"
 order: 2
 links:
   - label: "Inventory demo"
@@ -97,5 +97,3 @@ Web builds run at demo-stock, demo-hr, demo-sales and demo-helpdesk on budegloba
 Not done yet: validation on real RFID readers, a Play Store release, and real screenshots. The images in the backend README are design mockups, and the README says so.
 
 The work runs with AI coding agents. The repo carries agent instructions, and an hourly scheduled task works through the roadmap; I set the architecture, and the tests are the check.
-
-{/* Sources: bude-suite README (zero custom DocTypes, demo read-only, Sales CRM: client_request_id, base_modified/CONFLICT, HMAC-SHA256 intake, signed expiring quote links, 8 MB attachments, 15-min reminder worker, GPS accuracy/geofence, setup_doctor); release v2026.9.1 (2026-09-14, 8 assets: APK + web per app); bude-rfid-inventory README (four apps, Hive queue, EN/AR RTL, 80+ keys, vendor table all "Stub", "real vendor validation remains blocked until reader hardware is available", approval V1, labels PDF/ZPL); lib/core/sync/sync_engine.dart (_maxAttempts 5, _pollInterval 30 s, backoff min(300, 2^n + jitter), SubmitFatal vs SubmitRetryable); pending_operation.dart (pendingApproval/pending/inflight/succeeded/failed); backend doctype folders (4: mobile_application, mobile_app_screen, mobile_screen_role_permission, mobile_screen_user_override); services/common/demo_readonly.py docstring (has_permission attempt, request-level guard, deny-by-default, hardcoded set); tree (237 *_test.dart / test_*.py files); commits (354, 2026-06-02 → 2026-09-14); AGENTS.md, CLAUDE.md, scripts/run-hourly-roadmap-agent.ps1; .NET MAUI predecessor repo dates 2025-10-04 → 2025-11-28 (org scan); local clones: Chainway-C72-UHF-RFID-Integration-with-ERPNext (proposal, 2025-09-27/28), MauiBlazor-FullStack-Template-with-Keycloak README (ASP.NET Core API, Keycloak OIDC, MudBlazor, stored-procedure-only data access; 2025-09-25 → 10-01), BUDE-RFID-Tagging-Manager (Frappe app plan, 2025-10-03), BUDE-RFID-Tagging-Manager-v2 design spec (dashboard, tagging, readers, products, queue, reports, settings); live health ping 2026-10-06 (bude_api 0.1.0, ERPNext 16.31.1). */}

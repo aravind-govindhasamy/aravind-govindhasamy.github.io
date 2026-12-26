@@ -20,7 +20,7 @@ export function CaseStudyList({ items }: { items: CaseStudy[] }) {
             height={80}
             loading="lazy"
             decoding="async"
-            className="size-20 flex-none rounded-lg border border-border object-cover"
+            className="size-20 flex-none rounded-lg border border-border object-cover object-right"
           />
           <div className="flex min-w-0 flex-col gap-1">
             <p className="font-medium tracking-tight">

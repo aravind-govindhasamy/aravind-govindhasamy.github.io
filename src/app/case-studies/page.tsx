@@ -1,4 +1,3 @@
-import BlurFade from "@/components/magicui/blur-fade";
 import { CaseStudyList } from "@/components/case-study-list";
 import { allCaseStudies } from "content-collections";
 import type { Metadata } from "next";
@@ -23,7 +22,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: `${DATA.url}/opengraph-image`,
+        url: `${DATA.url}/og.png`,
         width: 1200,
         height: 630,
         alt: `Case Studies — ${DATA.name}`,
@@ -34,28 +33,26 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: `Case Studies | ${DATA.name}`,
     description,
-    images: [`${DATA.url}/opengraph-image`],
+    images: [`${DATA.url}/og.png`],
   },
 };
-
-const BLUR_FADE_DELAY = 0.04;
 
 export default function CaseStudiesPage() {
   const caseStudies = [...allCaseStudies].sort((a, b) => a.order - b.order);
 
   return (
     <section id="case-studies">
-      <BlurFade delay={BLUR_FADE_DELAY}>
+      <div>
         <h1 className="text-2xl font-semibold tracking-tight mb-2">Case Studies <span className="ml-1 bg-card border border-border rounded-md px-2 py-1 text-muted-foreground text-sm">{caseStudies.length}</span></h1>
         <p className="text-sm text-muted-foreground mb-8">
           The longer story behind the projects: what the problem was, what I
           built, the decisions that mattered, and what is still unfinished.
         </p>
-      </BlurFade>
-      <BlurFade delay={BLUR_FADE_DELAY * 2}>
+      </div>
+      <div>
         <CaseStudyList items={caseStudies} />
-      </BlurFade>
-      <BlurFade delay={BLUR_FADE_DELAY * 3}>
+      </div>
+      <div>
         <h2 id="studies" className="text-xl font-semibold tracking-tight mt-14 mb-2">Studies and experiments</h2>
         <p className="text-sm text-muted-foreground mb-6">
           Smaller work: research, notes and tools I made to learn something or
@@ -84,7 +81,7 @@ export default function CaseStudiesPage() {
             </li>
           ))}
         </ul>
-      </BlurFade>
+      </div>
     </section>
   );
 }

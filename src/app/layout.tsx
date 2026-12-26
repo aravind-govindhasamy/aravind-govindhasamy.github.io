@@ -64,7 +64,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: `${DATA.url}/opengraph-image`,
+        url: `${DATA.url}/og.png`,
         width: 1200,
         height: 630,
         alt: `${DATA.name} — ${DATA.role}`,
@@ -86,7 +86,7 @@ export const metadata: Metadata = {
     title: `${DATA.name} — ${DATA.role}`,
     description: DATA.description,
     card: "summary_large_image",
-    images: [`${DATA.url}/opengraph-image`],
+    images: [`${DATA.url}/og.png`],
     creator: "@aravindapg06",
   },
   verification: {

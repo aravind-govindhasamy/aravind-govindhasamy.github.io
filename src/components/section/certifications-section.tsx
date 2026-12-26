@@ -1,21 +1,16 @@
 /* eslint-disable @next/next/no-img-element */
 import { DATA } from "@/data/resume";
-import BlurFade from "@/components/magicui/blur-fade";
-
-const BLUR_FADE_DELAY = 0.04;
+import Link from "next/link";
 
 export default function CertificationsSection() {
   return (
     <div className="flex min-h-0 flex-col gap-y-6">
-      <BlurFade delay={BLUR_FADE_DELAY * 14}>
-        <h2 className="text-xl font-bold">Certifications</h2>
-      </BlurFade>
+      <div>
+        <h2 className="text-xl font-bold">Certifications and Awards</h2>
+      </div>
       <div className="flex flex-col gap-8">
         {DATA.certifications.map((certification, index) => (
-          <BlurFade
-            key={certification.title + certification.date}
-            delay={BLUR_FADE_DELAY * 15 + index * 0.05}
-          >
+          <div key={certification.title + certification.date}>
             <div className="flex items-center gap-x-3 justify-between">
               <div className="flex items-center gap-x-3 flex-1 min-w-0">
                 {certification.image ? (
@@ -44,9 +39,12 @@ export default function CertificationsSection() {
                 <span>{certification.date}</span>
               </div>
             </div>
-          </BlurFade>
+          </div>
         ))}
       </div>
+      <Link href="/credentials" className="text-sm text-primary hover:underline underline-offset-4 w-fit">
+        All course credentials
+      </Link>
     </div>
   );
 }

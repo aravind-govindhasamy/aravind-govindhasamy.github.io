@@ -10,8 +10,6 @@ order: 3
 links:
   - label: "Shop"
     href: "https://shop.budeglobal.in/"
-  - label: "Seller studio"
-    href: "https://vendor.budeglobal.in/"
 ---
 
 Coimbatore has people who crochet, keep bees and run 3D printers from home. BUDE MADE, first called Kovai Senpai, is meant to be the place to buy from them, or to ask one of them to make something.
@@ -96,8 +94,6 @@ The engineering is further along than the business:
 - Permissions are pinned for every role across all 55 marketplace DocTypes, with raw delete denied everywhere.
 - The API reference, audited from source, lists 401 v1 methods, 38 reachable without a session.
 
-The backend, studio and shop repositories are private; the shop and studio are live at shop.budeglobal.in and vendor.budeglobal.in.
+The backend, studio and shop repositories are private; the shop is live at shop.budeglobal.in.
 
 Development runs with AI coding agents under written agent instructions; the decision records, tests and audits are how the work is checked.
-
-{/* Sources: bude-made-marketplace README (two intents, one BM Order engine, Frappe 16); docs/decisions/0001 (modular monolith, adapters), 0002 (Webshop checked on bench 2026-08-18: no e-commerce doctypes in ERPNext 16, Website Item has no seller field, cart single company, "single-vendor by construction"), 0003 (frontend owns no identity/price/totals/state/permissions), 0005 (owner/staff-only coordinates, one-way fingerprint, no third-party tiles); docs/IMPLEMENTATION_STATUS.md (KS-089 nine POST-only actions, KS-090 one immutable event per transition, KS-080/KS-094 concurrency harnesses, KS-137 SAVEPOINT defect + locking read, KS-134 55 DocTypes, 947/947 + 58 tests, studio 123 Vitest + 6 smokes, shop 34 tests); docs/RESTORE_DRILL.md (2026-08-21, RTO 359 s, 2.5 MiB, installed_apps finding, scheduled backup captures no files); docs/API_REFERENCE.md (401 methods, 38 public, audited 2026-09-06); docs/DEMO_SITE.md + RISK_REGISTER.md (R-002/R-003 open, fictional sellers); bude-made-shop README ("Caching is a correctness concern", stableRequestId); bude-made-vendor README (price-per-gram rate cards, Three.js STL inspector); docs/features KS-046/047/048 (3D printing, crochet, honey); bude_core tree (custom_fields, apply_all_custom_fields.py, security/fix_all_csrf_errors.py) and repo dates (bude-connect-web 2025-12-20 → 2026-04-13); AGENTS.md + docs/MASTER_PROMPT.md. */}

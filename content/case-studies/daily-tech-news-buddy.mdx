@@ -76,5 +76,3 @@ It started as a Google AI Studio export; the feeds, the fallback chain, the cach
 Still unfinished: the browser tab still says "My Google AI Studio App", the repo root still has debug scripts, and the server-timestamp rule is missing.
 
 It is still in development, and I built it for my own reading first.
-
-{/* Sources: README.md; server.ts (endpoints, model, JSON schema, 429 handling); src/services/newsService.ts (fetchWithTimeout 4500/4000 ms, rss2json → allorigins → codetabs, DOMParser, CACHE_EXPIRY_MS 15 min, slice(0, 50), static fallback); security_spec.md (12 negative payloads); firestore.rules (default deny, request.auth.uid checks, createdAt only size-checked); commit log (12 commits, 2026-04-09 → 2026-07-28); live <title> checked 2026-10-06. */}

@@ -58,7 +58,7 @@ export async function generateMetadata({
       url: `${DATA.url}/blog/${slug}`,
       images: [
         {
-          url: image ? `${DATA.url}${image}` : `${DATA.url}/blog/${slug}/opengraph-image`,
+          url: image ? `${DATA.url}${image}` : `${DATA.url}/og.png`,
           width: 1200,
           height: 630,
           alt: title,
@@ -69,7 +69,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title,
       description,
-      images: [image ? `${DATA.url}${image}` : `${DATA.url}/blog/${slug}/opengraph-image`],
+      images: [image ? `${DATA.url}${image}` : `${DATA.url}/og.png`],
     },
   };
 }
@@ -111,7 +111,7 @@ export default async function Blog({
     },
     image: post.image
       ? `${DATA.url}${post.image}`
-      : `${DATA.url}/blog/${slug}/opengraph-image`,
+      : `${DATA.url}/og.png`,
     url: `${DATA.url}/blog/${slug}`,
     author: {
       "@type": "Person",

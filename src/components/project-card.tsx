@@ -12,7 +12,7 @@ function ProjectImage({ src, alt }: { src: string; alt: string }) {
   const [imageError, setImageError] = useState(false);
 
   if (!src || imageError) {
-    return <div className="w-full h-52 sm:h-64 bg-muted" />;
+    return <div className="w-full aspect-[2/1] bg-muted" />;
   }
 
   return (
@@ -20,8 +20,8 @@ function ProjectImage({ src, alt }: { src: string; alt: string }) {
       src={src}
       alt={alt}
       width={800}
-      height={450}
-      className="w-full h-52 sm:h-64 object-cover"
+      height={400}
+      className="w-full aspect-[2/1] object-cover"
       onError={() => setImageError(true)}
       loading="lazy"
       decoding="async"
@@ -86,7 +86,7 @@ export function ProjectCard({
                   loop
                   muted
                   playsInline
-                  className="w-full h-52 sm:h-64 object-cover"
+                  className="w-full aspect-[2/1] object-cover"
                 />
               ) : (
                 <ProjectImage src={image ?? ""} alt={title} />
@@ -99,7 +99,7 @@ export function ProjectCard({
               loop
               muted
               playsInline
-              className="w-full h-52 sm:h-64 object-cover"
+              className="w-full aspect-[2/1] object-cover"
             />
           ) : (
             <ProjectImage src={image ?? ""} alt={title} />

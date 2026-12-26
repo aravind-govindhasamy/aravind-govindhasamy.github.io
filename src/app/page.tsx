@@ -1,8 +1,5 @@
 /* eslint-disable @next/next/no-img-element */
-import BlurFade from "@/components/magicui/blur-fade";
-import BlurFadeText from "@/components/magicui/blur-fade-text";
 import { Icons } from "@/components/icons";
-import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { buttonVariants } from "@/components/ui/button";
 import { DATA, RESUME_URL } from "@/data/resume";
 import { cn } from "@/lib/utils";
@@ -11,12 +8,9 @@ import Markdown from "react-markdown";
 import CaseStudiesSection from "@/components/section/case-studies-section";
 import CertificationsSection from "@/components/section/certifications-section";
 import ContactSection from "@/components/section/contact-section";
-import HackathonsSection from "@/components/section/hackathons-section";
 import ProjectsSection from "@/components/section/projects-section";
 import WorkSection from "@/components/section/work-section";
 import { ArrowUpRight } from "lucide-react";
-
-const BLUR_FADE_DELAY = 0.04;
 
 export default function Page() {
   return (
@@ -102,27 +96,16 @@ export default function Page() {
         <div className="mx-auto w-full max-w-2xl space-y-8">
           <div className="gap-2 gap-y-6 flex flex-col md:flex-row justify-between">
             <div className="gap-2 flex flex-col order-2 md:order-1">
-              <BlurFadeText
-                delay={BLUR_FADE_DELAY}
-                className="text-sm font-medium text-primary tracking-wide uppercase"
-                yOffset={8}
-                as="p"
-                text={DATA.role}
-              />
-              <BlurFadeText
-                delay={BLUR_FADE_DELAY}
-                className="text-3xl font-semibold tracking-tighter sm:text-4xl lg:text-5xl"
-                yOffset={8}
-                as="h1"
-                text={`Hi, I'm ${DATA.name.split(" ")[0]}`}
-              />
-              <BlurFadeText
-                className="text-muted-foreground max-w-[600px] md:text-lg"
-                delay={BLUR_FADE_DELAY}
-                as="p"
-                text={DATA.tagline}
-              />
-              <BlurFade delay={BLUR_FADE_DELAY * 2}>
+              <p className="text-sm font-medium text-primary tracking-wide uppercase">
+                {DATA.role}
+              </p>
+              <h1 className="text-3xl font-semibold tracking-tighter sm:text-4xl lg:text-5xl">
+                Hi, I&apos;m {DATA.name.split(" ")[0]}
+              </h1>
+              <p className="text-muted-foreground max-w-[600px] md:text-lg">
+                {DATA.tagline}
+              </p>
+              <div>
                 <div className="flex flex-wrap items-center gap-3 pt-3">
                   <Link href="/#projects" className={cn(buttonVariants({ size: "sm" }))}>
                     View Projects
@@ -154,46 +137,51 @@ export default function Page() {
                     <Icons.linkedin className="size-5" aria-hidden />
                   </Link>
                 </div>
-              </BlurFade>
+              </div>
             </div>
-            <BlurFade delay={BLUR_FADE_DELAY} className="order-1 md:order-2">
-              <Avatar className="size-24 md:size-32 border rounded-full shadow-lg ring-4 ring-muted">
-                <AvatarImage alt={`Portrait of ${DATA.name}`} src={DATA.avatarUrl} />
-                <AvatarFallback>{DATA.initials}</AvatarFallback>
-              </Avatar>
-            </BlurFade>
+            <div className="order-1 md:order-2 shrink-0">
+              {/* Plain img, not Radix Avatar: that one only renders the photo after JS loads. */}
+              <img
+                src={DATA.avatarUrl}
+                alt={`Portrait of ${DATA.name}`}
+                width={128}
+                height={128}
+                fetchPriority="high"
+                className="size-24 md:size-32 border rounded-full shadow-lg ring-4 ring-muted object-cover"
+              />
+            </div>
           </div>
         </div>
       </section>
       <section id="about">
         <div className="flex min-h-0 flex-col gap-y-4">
-          <BlurFade delay={BLUR_FADE_DELAY * 3}>
+          <div>
             <h2 className="text-xl font-bold">About</h2>
-          </BlurFade>
-          <BlurFade delay={BLUR_FADE_DELAY * 4}>
+          </div>
+          <div>
             <div className="prose max-w-full text-pretty font-sans leading-relaxed text-muted-foreground dark:prose-invert">
               <Markdown>
                 {DATA.summary}
               </Markdown>
             </div>
-          </BlurFade>
+          </div>
         </div>
       </section>
       <section id="work">
         <div className="flex min-h-0 flex-col gap-y-6">
-          <BlurFade delay={BLUR_FADE_DELAY * 5}>
+          <div>
             <h2 className="text-xl font-bold">Work Experience</h2>
-          </BlurFade>
-          <BlurFade delay={BLUR_FADE_DELAY * 6}>
+          </div>
+          <div>
             <WorkSection />
-          </BlurFade>
+          </div>
         </div>
       </section>
       <section id="education">
         <div className="flex min-h-0 flex-col gap-y-6">
-          <BlurFade delay={BLUR_FADE_DELAY * 7}>
+          <div>
             <h2 className="text-xl font-bold">Education</h2>
-          </BlurFade>
+          </div>
           <div className="flex flex-col gap-8">
             {DATA.education.map((education, index) => {
               const hasLink = Boolean(education.href);
@@ -234,10 +222,7 @@ export default function Page() {
               );
 
               return (
-                <BlurFade
-                  key={`${education.school}-${education.degree}`}
-                  delay={BLUR_FADE_DELAY * 8 + index * 0.05}
-                >
+                <div key={`${education.school}-${education.degree}`}>
                   {hasLink ? (
                     <Link
                       href={education.href}
@@ -252,7 +237,7 @@ export default function Page() {
                       {content}
                     </div>
                   )}
-                </BlurFade>
+                </div>
               );
             })}
           </div>
@@ -260,15 +245,12 @@ export default function Page() {
       </section>
       <section id="skills">
         <div className="flex min-h-0 flex-col gap-y-6">
-          <BlurFade delay={BLUR_FADE_DELAY * 9}>
+          <div>
             <h2 className="text-xl font-bold">Skills</h2>
-          </BlurFade>
+          </div>
           <div className="flex flex-col gap-6">
             {DATA.skills.map((group, groupId) => (
-              <BlurFade
-                key={group.category}
-                delay={BLUR_FADE_DELAY * 10 + groupId * 0.05}
-              >
+              <div key={group.category}>
                 <div className="flex flex-col gap-2.5">
                   <h3 className="text-sm font-semibold text-muted-foreground">
                     {group.category}
@@ -289,33 +271,28 @@ export default function Page() {
                     ))}
                   </div>
                 </div>
-              </BlurFade>
+              </div>
             ))}
           </div>
         </div>
       </section>
       <section id="case-studies">
-        <BlurFade delay={BLUR_FADE_DELAY * 11}>
+        <div>
           <CaseStudiesSection />
-        </BlurFade>
+        </div>
       </section>
       <section id="projects">
-        <BlurFade delay={BLUR_FADE_DELAY * 11}>
+        <div>
           <ProjectsSection />
-        </BlurFade>
-      </section>
-      <section id="hackathons">
-        <BlurFade delay={BLUR_FADE_DELAY * 13}>
-          <HackathonsSection />
-        </BlurFade>
+        </div>
       </section>
       <section id="certifications">
         <CertificationsSection />
       </section>
       <section id="contact">
-        <BlurFade delay={BLUR_FADE_DELAY * 16}>
+        <div>
           <ContactSection />
-        </BlurFade>
+        </div>
       </section>
     </main>
   );

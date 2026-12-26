@@ -11,15 +11,12 @@ import {
   NotebookIcon,
   UserIcon,
 } from "lucide-react";
-import type { ReactNode } from "react";
 import { ReactLight } from "@/components/ui/svgs/reactLight";
 import { Typescript } from "@/components/ui/svgs/typescript";
 import { Nodejs } from "@/components/ui/svgs/nodejs";
 import { Python } from "@/components/ui/svgs/python";
 import { Postgresql } from "@/components/ui/svgs/postgresql";
 import { Csharp } from "@/components/ui/svgs/csharp";
-
-type HackathonLink = { title: string; icon: ReactNode; href: string };
 
 export const RESUME_URL = "/resume.pdf";
 
@@ -31,39 +28,17 @@ export const DATA = {
   locationLink: "https://www.google.com/maps/place/Coimbatore",
   role: "Full Stack Developer | IoT & RFID Systems",
   tagline:
-    "Building reliable web platforms, device integrations, and intelligent automation systems.",
+    "I connect real hardware to working software: RFID readers, GPS trackers and kiosks, and the APIs, dashboards and apps behind them.",
   description:
-    "Full Stack Developer with 4 years of hands-on experience building backend services, web applications, and IoT/RFID integrations for production environments.",
+    "Full-stack developer with 4 years of experience connecting RFID readers, GPS trackers and kiosks to the APIs, dashboards and apps behind them.",
   summary:
-    `I'm a full-stack developer with 4 years of hands-on production experience across backend services, web applications, databases, Linux, and hardware-connected systems. At [Semicon Media](https://www.circuitdigest.cloud/), I build FastAPI and MQTT services, React dashboards, GPS tracking, payment and M2M SIM integrations, WebRTC video, and computer vision APIs for Circuit Digest Cloud. Previously, I developed campus systems at PSGR Krishnammal College and spent 2.5 years at 2CQR Automation connecting RFID readers and kiosks with ILMS platforms including SOUL, KOHA, and AutoLib. I learn by building, testing, debugging, and iterating until the whole system works reliably. More: [education](/#education), [certifications](/#certifications), or [download my resume](${RESUME_URL}).`,
+    `I'm a full-stack developer who works where software meets hardware. At [Semicon Media](https://www.circuitdigest.cloud/), I'm the main developer of Circuit Digest Cloud, a free IoT platform for makers: device telemetry, GPS tracking, alerts and computer vision APIs, built with FastAPI, MQTT and React.
+
+Before that, I piloted an RFID gate and rolled out IT asset tracking to 1,800+ endpoints at PSGR Krishnammal College. I also spent 2.5 years at 2CQR Automation, connecting RFID readers and kiosks to library systems across 20+ university sites, mostly in C# and .NET.
+
+I'm now doing a part-time PhD on RFID-enabled systems. You can read the [case studies](/case-studies) or [download my resume](${RESUME_URL}).`,
   avatarUrl: "/me.webp",
   skills: [
-    {
-      category: "Backend",
-      items: [
-        { name: "Python", icon: Python },
-        { name: "FastAPI", icon: undefined },
-        { name: "Node.js", icon: Nodejs },
-        { name: "C# / .NET", icon: Csharp },
-        { name: "REST APIs", icon: undefined },
-      ],
-    },
-    {
-      category: "Frontend",
-      items: [
-        { name: "React", icon: ReactLight },
-        { name: "TypeScript", icon: Typescript },
-      ],
-    },
-    {
-      category: "Data & Systems",
-      items: [
-        { name: "PostgreSQL", icon: Postgresql },
-        { name: "MySQL", icon: undefined },
-        { name: "Linux", icon: undefined },
-        { name: "Git", icon: undefined },
-      ],
-    },
     {
       category: "IoT & Integration",
       items: [
@@ -73,12 +48,40 @@ export const DATA = {
         { name: "ERPNext / Frappe", icon: undefined },
       ],
     },
+    {
+      category: "Backend",
+      items: [
+        { name: "Python", icon: Python },
+        { name: "FastAPI", icon: undefined },
+        { name: "C# / .NET", icon: Csharp },
+        { name: "Node.js", icon: Nodejs },
+        { name: "REST APIs", icon: undefined },
+      ],
+    },
+    {
+      category: "Frontend",
+      items: [
+        { name: "React", icon: ReactLight },
+        { name: "Next.js", icon: undefined },
+        { name: "TypeScript", icon: Typescript },
+      ],
+    },
+    {
+      category: "Data & Systems",
+      items: [
+        { name: "PostgreSQL", icon: Postgresql },
+        { name: "SQL Server", icon: undefined },
+        { name: "MySQL", icon: undefined },
+        { name: "Linux", icon: undefined },
+        { name: "Git", icon: undefined },
+      ],
+    },
   ],
   navbar: [
     { href: "/", icon: HomeIcon, label: "Home", hideOnMobile: false },
     { href: "/#about", icon: UserIcon, label: "About", hideOnMobile: true },
     { href: "/#work", icon: BriefcaseIcon, label: "Experience", hideOnMobile: true },
-    { href: "/#projects", icon: FolderGit2Icon, label: "Projects", hideOnMobile: false },
+    { href: "/projects", icon: FolderGit2Icon, label: "Projects", hideOnMobile: false },
     // Desktop only: the mobile dock is already full; the home section links here.
     { href: "/case-studies", icon: LayersIcon, label: "Case Studies", hideOnMobile: true },
     { href: "/#skills", icon: CpuIcon, label: "Skills", hideOnMobile: true },
@@ -164,14 +167,26 @@ export const DATA = {
     {
       company: "2CQR Automation Private Limited",
       href: "https://2cqr.com/",
-      badges: ["2.5 Years Experience"],
+      badges: [],
       location: "Coimbatore, India",
       title: "Software Developer - IoT, RFID & Enterprise Systems",
       logoUrl: "/logos/2cqr.webp",
-      start: "May 2022",
+      start: "Nov 2022",
       end: "Oct 2024",
       description:
-        "Built, deployed, and supported RFID library and enterprise software across 20+ university client sites. Connected RFID gates and kiosks with INFLIBNET SOUL, KOHA, AutoLib, and eGranthalaya through database and SIP2 integrations. Developed iSmartShelf and Smart Return DropBox systems using H002/H003 readers, ISO 28560 data models, optical sensors, and Razorpay. Also worked on Node.js/Express retail ERP and attendance systems and diagnosed 150+ production issues involving UID/CSN conversion, RS-232 timeouts, SQL deadlocks, and offline synchronization.",
+        "Built, deployed, and supported RFID library and enterprise software across 20+ university client sites. Connected RFID gates and kiosks with INFLIBNET SOUL, KOHA, AutoLib, and eGranthalaya through database and SIP2 integrations. Developed iSmartShelf and Smart Return DropBox systems using H002/H003 readers, ISO 28560 data models, optical sensors, and Razorpay. Also worked on retail ERP and attendance systems and diagnosed 150+ production issues involving UID/CSN conversion, RS-232 timeouts, SQL deadlocks, and offline synchronization.",
+    },
+    {
+      company: "2CQR Automation Private Limited",
+      href: "https://2cqr.com/",
+      badges: [],
+      location: "Coimbatore, India",
+      title: ".NET Developer Intern",
+      logoUrl: "/logos/2cqr.webp",
+      start: "May 2022",
+      end: "Oct 2022",
+      description:
+        "Six-month internship through campus placement, leading to a full-time developer role. Worked in C#, .NET, ASP.NET, and SQL Server on desktop and web modules for library automation, and helped integrate RFID readers with C# desktop applications, REST API endpoints, and hardware testing.",
     },
   ],
   education: [
@@ -200,6 +215,7 @@ export const DATA = {
       end: "2022",
     },
   ],
+  // "featured" projects show on the home page; /projects lists them all, in this order.
   projects: [
     {
       title: "Circuit Digest Cloud - IoT Platform",
@@ -208,9 +224,9 @@ export const DATA = {
       active: true,
       featured: true,
       // TODO(aravind): add verified metrics (device count, users, uptime) when available
-      role: "Full-stack developer - backend services, dashboards, CV APIs, deployment",
+      role: "Main developer - backend, dashboards, integrations, deployment",
       description:
-        "A cloud-based IoT platform (similar to Blynk / Arduino Cloud / ThingsBoard) enabling real-time device communication, monitoring, alerting, GPS tracking (GeoLinker), cellular connectivity management, Razorpay payments, Google Home integration, and AI-powered computer vision APIs for license plate, object, helmet, and face detection.",
+        "A free IoT cloud for makers, live today. Devices report over MQTT, on Wi-Fi or cellular; the platform turns that into dashboards, GPS maps with geofences, and alerts by email, SMS or WhatsApp. It also offers computer vision APIs, Google Home control and an AI assistant that can query a user's own devices.",
       technologies: [
         "FastAPI",
         "MQTT",
@@ -236,6 +252,124 @@ export const DATA = {
         },
       ],
       image: "/projects/circuit-digest-cloud.webp",
+      video: "",
+    },
+    {
+      title: "Bude Suite - Four Offline-First Apps for ERPNext",
+      href: "https://www.budeglobal.in/products/bude-mobile-suite",
+      dates: "Oct 2025 - Present",
+      active: true,
+      featured: true,
+      role: "Sole developer - four Flutter apps, the Frappe API layer, the pilot server",
+      description:
+        "Inventory, HR, Sales and Helpdesk apps for people who work away from a desk. Work is saved on the phone first and syncs to standard ERPNext records when the signal returns. Released as Android APKs with live web demos on a pilot server; RFID scanning is tested against a demo reader, not yet on vendor hardware.",
+      technologies: ["Flutter", "Dart", "Riverpod", "Hive", "ERPNext v16", "Frappe", "Python", "Kotlin"],
+      links: [
+        {
+          type: "Case Study",
+          href: "/case-studies/bude-suite",
+          icon: <LayersIcon className="size-3" />,
+        },
+        {
+          type: "Inventory Demo",
+          href: "https://demo-stock.budeglobal.in/",
+          icon: <Icons.globe className="size-3" />,
+        },
+        {
+          type: "HR Demo",
+          href: "https://demo-hr.budeglobal.in/",
+          icon: <Icons.globe className="size-3" />,
+        },
+        {
+          type: "Sales Demo",
+          href: "https://demo-sales.budeglobal.in/",
+          icon: <Icons.globe className="size-3" />,
+        },
+        {
+          type: "Helpdesk Demo",
+          href: "https://demo-helpdesk.budeglobal.in/",
+          icon: <Icons.globe className="size-3" />,
+        },
+        {
+          type: "Download APK",
+          href: "https://github.com/BUDEGlobalEnterprise/bude-suite/releases/tag/v2026.9.1",
+          icon: <Icons.download className="size-3" />,
+        },
+        {
+          type: "Backend Source",
+          href: "https://github.com/BUDEGlobalEnterprise/bude-suite",
+          icon: <Icons.github className="size-3" />,
+        },
+      ],
+      image: "/projects/bude-suite.webp",
+      video: "",
+    },
+    {
+      title: "RFID Campus Gate - PSGR Krishnammal College",
+      href: "",
+      dates: "Oct 2024 - Nov 2025",
+      active: false,
+      featured: true,
+      role: "End to end - vendor selection, reader installation, software, testing",
+      description:
+        "A gate that records students as they walk through, without anyone stopping to tap a card, on a campus where about 10,000 pass each day. I tested readers from three vendors, wrote the C# agent that filters repeat reads and attaches a camera frame, and traced missing reads to aluminium ID card holders. It stayed a pilot: equipping the gate cost too much.",
+      technologies: ["C#", "UHF RFID", "SQL Server", "Metabase"],
+      links: [
+        {
+          type: "Case Study",
+          href: "/case-studies/psgr-kcw",
+          icon: <LayersIcon className="size-3" />,
+        },
+      ],
+      image: "",
+      video: "",
+    },
+    {
+      title: "iSmartShelf & Automated DropBox RFID Suite",
+      href: "",
+      dates: "Aug 2023 - May 2024",
+      active: false,
+      featured: true,
+      role: "Lead Systems & Hardware Integration Developer - Reader SDK, SIP2, Razorpay",
+      description:
+        "Hardware and software that let library patrons borrow and return books on their own, deployed at university libraries through 2CQR. Connects UHF and HF readers (H002/H003), patron card sensing and mechanical book return to the library system over SIP2, with overdue fines paid through Razorpay.",
+      technologies: [
+        "C#",
+        ".NET",
+        "RFID (H002/H003)",
+        "SIP2 Protocol",
+        "Razorpay",
+        "MSSQL",
+        "Serial Communication",
+      ],
+      links: [
+      ],
+      image: "/projects/library-dropbox.webp",
+      video: "",
+    },
+    {
+      title: "BUDE MADE - Custom Multi-Vendor Marketplace Suite",
+      href: "https://shop.budeglobal.in/",
+      dates: "Dec 2025 - Present",
+      active: true,
+      featured: true,
+      role: "Full-Stack Developer - marketplace backend, seller studio, Next.js shop",
+      description:
+        "A pre-launch marketplace for local makers. Buyers can purchase a finished product, or post a request and compare private quotes. Both paths end in one order engine with an audit trail. A single Frappe app is the system of record, with a Vue 3 seller studio and a Next.js shop on top.",
+      technologies: ["Frappe 16", "Python", "MariaDB", "Redis", "Vue 3", "Next.js 16", "Nginx", "Cloudflare Tunnels"],
+      links: [
+        {
+          type: "Case Study",
+          href: "/case-studies/bude-made",
+          icon: <LayersIcon className="size-3" />,
+        },
+        {
+          type: "Consumer Store",
+          href: "https://shop.budeglobal.in/",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "/projects/bude-made-marketplace.webp",
       video: "",
     },
     {
@@ -278,7 +412,6 @@ export const DATA = {
       href: "https://www.budeglobal.in/",
       dates: "2025 - Present",
       active: true,
-      featured: true,
       role: "Founder & Full-Stack Developer - Next.js 16, Payload CMS 3, PostgreSQL",
       description:
         "Flagship website for BUDE Global, built with Next.js 16 and Payload CMS 3. It includes multi-locale pre-rendered routes, Lexical rich-text editing, Better-Auth security, and automated deployment to an on-premise Dell PowerEdge T40 server.",
@@ -303,7 +436,7 @@ export const DATA = {
           icon: <Icons.globe className="size-3" />,
         },
       ],
-      image: "/projects/bude-rfid-inventory.webp",
+      image: "/projects/bude-global.webp",
       video: "",
     },
     {
@@ -311,10 +444,9 @@ export const DATA = {
       href: "https://erp1.budeglobal.in/",
       dates: "2025 - Present",
       active: true,
-      featured: true,
       role: "System Administrator & Developer - ERPNext v16, Frappe, MariaDB, Redis",
       description:
-        "Centralized enterprise transaction and business logic engine running on on-premise Dell PowerEdge T40 infrastructure. Manages accounting ledgers, procurement, asset tracking, and role-based access control (RBAC), exposing secure REST APIs consumed as the centralized backend for BUDE MADE and all four downstream BUDE Android & Flutter mobile applications.",
+        "Self-hosted ERPNext v16 on the Dell PowerEdge T40. It holds the accounting, procurement, asset and role-permission records, and exposes the REST APIs behind the four Bude mobile apps.",
       technologies: [
         "ERPNext v16",
         "Frappe Framework",
@@ -341,274 +473,13 @@ export const DATA = {
           icon: <Icons.globe className="size-3" />,
         },
       ],
-      image: "/projects/glpi-asset-tracking.webp",
-      video: "",
-    },
-    {
-      title: "BUDE MADE - Custom Multi-Vendor Marketplace Suite",
-      href: "https://demo.budeglobal.in/",
-      dates: "2025 - Present",
-      active: true,
-      featured: true,
-      role: "Full-Stack Developer - Marketplace Core, Vendor Studio, Next.js Storefront",
-      description:
-        "A custom multi-vendor e-commerce project connecting three systems on a Dell PowerEdge T40: an administrative marketplace for catalogs, commissions, and split orders; a merchant onboarding portal; and a Next.js consumer storefront. Uses multi-tenant Nginx routing and Cloudflare Tunnel for access.",
-      technologies: [
-        "Frappe Framework",
-        "ERPNext Marketplace",
-        "Next.js",
-        "React",
-        "TypeScript",
-        "Tailwind CSS",
-        "MariaDB",
-        "Multi-Tenant Nginx",
-        "Cloudflare Tunnels",
-      ],
-      links: [
-        {
-          type: "Case Study",
-          href: "/case-studies/bude-made",
-          icon: <LayersIcon className="size-3" />,
-        },
-        {
-          type: "Marketplace Core",
-          href: "https://demo.budeglobal.in/",
-          icon: <Icons.globe className="size-3" />,
-        },
-        {
-          type: "Consumer Store",
-          href: "https://shop.budeglobal.in/",
-          icon: <Icons.globe className="size-3" />,
-        },
-        {
-          type: "Vendor Studio",
-          href: "https://vendor.budeglobal.in/",
-          icon: <Icons.globe className="size-3" />,
-        },
-      ],
-      image: "/projects/bude-made-marketplace.webp",
-      video: "",
-    },
-    {
-      title: "Bude Inventory - Mobile Warehouse & RFID App",
-      href: "https://www.budeglobal.in/products/bude-inventory-app",
-      dates: "2025 - Present",
-      active: true,
-      featured: true,
-      role: "Mobile Developer - Flutter Android / Web, ERPNext v16 Stock APIs, RFID/Barcode",
-      description:
-        "Scanning, transfers, receipts, and counts on the warehouse floor. Every entry lands in ERPNext, and the queue holds when the signal drops. Mobile Android and web application connected directly to the centralized erp1.budeglobal.in (ERPNext v16) backend for real-time barcode and bulk UHF/HF RFID tag scanning, automated cycle counts, purchase receipt verification, and multi-location warehouse material transfers.",
-      technologies: [
-        "Android",
-        "Flutter",
-        "Dart",
-        "ERPNext v16 REST API",
-        "UHF/HF RFID",
-        "Barcode Scanning",
-        "Offline-First Queue",
-        "Nginx",
-      ],
-      links: [
-        {
-          type: "Case Study",
-          href: "/case-studies/bude-suite",
-          icon: <LayersIcon className="size-3" />,
-        },
-        {
-          type: "Product Page",
-          href: "https://www.budeglobal.in/products/bude-inventory-app",
-          icon: <Icons.globe className="size-3" />,
-        },
-        {
-          type: "Live Demo",
-          href: "https://demo-stock.budeglobal.in/",
-          icon: <Icons.globe className="size-3" />,
-        },
-        {
-          type: "ERP Backend",
-          href: "https://erp1.budeglobal.in/",
-          icon: <Icons.globe className="size-3" />,
-        },
-        {
-          type: "Download APK",
-          href: "https://github.com/BUDEGlobalEnterprise/bude-suite/releases/tag/v2026.9.1",
-          icon: <Icons.download className="size-3" />,
-        },
-        {
-          type: "GitHub",
-          href: "https://github.com/BUDEGlobalEnterprise/bude-suite",
-          icon: <Icons.github className="size-3" />,
-        },
-      ],
-      image: "/projects/bude-rfid-inventory.webp",
-      video: "",
-    },
-    {
-      title: "Bude HR - Mobile Attendance & Workforce App",
-      href: "https://www.budeglobal.in/products/bude-hr-app",
-      dates: "2025 - Present",
-      active: true,
-      featured: true,
-      role: "Mobile Developer - Flutter Android / Web, ERPNext v16 HRMS APIs, Geo-Attendance",
-      description:
-        "Attendance, leave, claims, and payslips in the hands of the people they belong to. Managers approve from the same app. Enterprise workforce and employee self-service mobile Android application consuming centralized HRMS REST APIs on erp1.budeglobal.in (ERPNext v16) for real-time GPS geofenced attendance check-ins and check-outs, dynamic leave balances, expense claim filing, and supervisor approval queues.",
-      technologies: [
-        "Android",
-        "Flutter",
-        "Dart",
-        "ERPNext v16 HRMS",
-        "Geolocation API",
-        "Mobile UX",
-        "REST API",
-        "Nginx",
-      ],
-      links: [
-        {
-          type: "Case Study",
-          href: "/case-studies/bude-suite",
-          icon: <LayersIcon className="size-3" />,
-        },
-        {
-          type: "Product Page",
-          href: "https://www.budeglobal.in/products/bude-hr-app",
-          icon: <Icons.globe className="size-3" />,
-        },
-        {
-          type: "Live Demo",
-          href: "https://demo-hr.budeglobal.in/",
-          icon: <Icons.globe className="size-3" />,
-        },
-        {
-          type: "ERP Backend",
-          href: "https://erp1.budeglobal.in/",
-          icon: <Icons.globe className="size-3" />,
-        },
-        {
-          type: "Download APK",
-          href: "https://github.com/BUDEGlobalEnterprise/bude-suite/releases/tag/v2026.9.1",
-          icon: <Icons.download className="size-3" />,
-        },
-        {
-          type: "GitHub",
-          href: "https://github.com/BUDEGlobalEnterprise/bude-suite",
-          icon: <Icons.github className="size-3" />,
-        },
-      ],
-      image: "/projects/bude-hr-workforce.webp",
-      video: "",
-    },
-    {
-      title: "Bude Sales - Mobile Field Billing & POS App",
-      href: "https://www.budeglobal.in/products/bude-sales-app",
-      dates: "2025 - Present",
-      active: true,
-      featured: true,
-      role: "Mobile Developer - Flutter Android / Web, ERPNext v16 Selling APIs, Offline Sync",
-      description:
-        "A representative’s day: customers, visits, quotations, orders, and collections. ERPNext still decides price, stock, and credit. Commercial field sales and mobile POS Android application built for on-the-road sales agents with an offline-first transaction queue (Hive/IndexedDB) and automatic background sync to erp1.budeglobal.in (ERPNext v16).",
-      technologies: [
-        "Android",
-        "Flutter",
-        "Dart",
-        "ERPNext v16 Selling",
-        "Offline-First Sync",
-        "Hive DB",
-        "REST API",
-        "Nginx",
-      ],
-      links: [
-        {
-          type: "Case Study",
-          href: "/case-studies/bude-suite",
-          icon: <LayersIcon className="size-3" />,
-        },
-        {
-          type: "Product Page",
-          href: "https://www.budeglobal.in/products/bude-sales-app",
-          icon: <Icons.globe className="size-3" />,
-        },
-        {
-          type: "Live Demo",
-          href: "https://demo-sales.budeglobal.in/",
-          icon: <Icons.globe className="size-3" />,
-        },
-        {
-          type: "ERP Backend",
-          href: "https://erp1.budeglobal.in/",
-          icon: <Icons.globe className="size-3" />,
-        },
-        {
-          type: "Download APK",
-          href: "https://github.com/BUDEGlobalEnterprise/bude-suite/releases/tag/v2026.9.1",
-          icon: <Icons.download className="size-3" />,
-        },
-        {
-          type: "GitHub",
-          href: "https://github.com/BUDEGlobalEnterprise/bude-suite",
-          icon: <Icons.github className="size-3" />,
-        },
-      ],
-      image: "/projects/bude-sales-billing.webp",
-      video: "",
-    },
-    {
-      title: "Bude Helpdesk - Mobile Service Ticketing App",
-      href: "https://www.budeglobal.in/products/bude-helpdesk-app",
-      dates: "2025 - Present",
-      active: true,
-      featured: true,
-      role: "Mobile Developer - Flutter Android / Web, Frappe Helpdesk API, WebSockets",
-      description:
-        "Raise a ticket, answer one, or watch the queue. Requesters and agents see the same tickets through different eyes. Dual-perspective customer support and IT service desk Android & web application connecting directly to erp1.budeglobal.in (Frappe Helpdesk core) for real-time WebSocket messaging threads, SLA countdown timers, priority queues, and end-to-end incident resolution tracking.",
-      technologies: [
-        "Android",
-        "Flutter",
-        "Dart",
-        "Frappe Helpdesk API",
-        "ERPNext v16",
-        "WebSockets",
-        "Real-Time Triage",
-        "Nginx",
-      ],
-      links: [
-        {
-          type: "Case Study",
-          href: "/case-studies/bude-suite",
-          icon: <LayersIcon className="size-3" />,
-        },
-        {
-          type: "Product Page",
-          href: "https://www.budeglobal.in/products/bude-helpdesk-app",
-          icon: <Icons.globe className="size-3" />,
-        },
-        {
-          type: "Live Demo",
-          href: "https://demo-helpdesk.budeglobal.in/",
-          icon: <Icons.globe className="size-3" />,
-        },
-        {
-          type: "ERP Backend",
-          href: "https://erp1.budeglobal.in/",
-          icon: <Icons.globe className="size-3" />,
-        },
-        {
-          type: "Download APK",
-          href: "https://github.com/BUDEGlobalEnterprise/bude-suite/releases/tag/v2026.9.1",
-          icon: <Icons.download className="size-3" />,
-        },
-        {
-          type: "GitHub",
-          href: "https://github.com/BUDEGlobalEnterprise/bude-suite",
-          icon: <Icons.github className="size-3" />,
-        },
-      ],
-      image: "/projects/bude-helpdesk-ticketing.webp",
+      image: "/projects/bude-erp.webp",
       video: "",
     },
     {
       title: "Daily Tech News Buddy",
       href: "https://news.budeglobal.in/",
-      dates: "Apr 2026 - Present",
+      dates: "Apr 2026 - Jul 2026",
       active: true,
       description:
         "AI-powered daily tech news companion deployed on BUDE Global infrastructure (news.budeglobal.in) and built with Google AI Studio - fetches and summarizes the day's tech headlines using the Gemini API.",
@@ -634,41 +505,13 @@ export const DATA = {
       video: "",
     },
     {
-      title: "iSmartShelf & Automated DropBox RFID Suite",
-      href: "",
-      dates: "Aug 2023 - May 2024",
-      active: false,
-      featured: true,
-      role: "Lead Systems & Hardware Integration Developer - Reader SDK, SIP2, Razorpay",
-      description:
-        "Automated library circulation and inventory hardware ecosystem deployed at premier client institutions (SRM, Crescent, PSG Tech). Integrates UHF/HF RFID readers (H002/H003), SIP2 and DDanish data models, patron card sensing, mechanical pusher returns, and real-time fine calculation with Razorpay payment gateway integration.",
-      technologies: [
-        "C#",
-        ".NET",
-        "RFID (H002/H003)",
-        "SIP2 Protocol",
-        "Razorpay",
-        "MSSQL",
-        "Serial Communication",
-      ],
-      links: [
-        {
-          type: "Case Study",
-          href: "/case-studies/library-fine-kiosk",
-          icon: <LayersIcon className="size-3" />,
-        },
-      ],
-      image: "/projects/library-kiosk.webp",
-      video: "",
-    },
-    {
       title: "Bude Global Neuro-Chain",
       href: "https://invent.budeglobal.in/",
-      dates: "Jun 2025 - Present",
+      dates: "Jan 2026 - Jun 2026",
       active: true,
       description:
-        "Interactive visualization of human innovation as a non-linear network, showing how technologies build upon each other from fire to AGI. Built a dynamic node-link graph with a responsive React UI for exploring technology evolution and dependencies. Powered by Bude Global.",
-      technologies: ["React", "JavaScript", "HTML5", "CSS3", "Graph Visualization"],
+        "An explorable map of how inventions depend on each other, from fire to AGI: 715 inventions and 1,817 links drawn on a 2D canvas. You can pan and zoom by hand gesture through a webcam, with hand tracking running in a Web Worker. Open source, with eight outside contributors.",
+      technologies: ["React 19", "JavaScript", "Canvas 2D", "MediaPipe Hands", "Web Workers", "Vite"],
       links: [
         {
           type: "Case Study",
@@ -692,11 +535,11 @@ export const DATA = {
     {
       title: "BUDE Global - Tech Presentations",
       href: "https://ppt.budeglobal.in/",
-      dates: "Jun 2025 - Present",
+      dates: "Nov 2025 - Present",
       active: true,
       description:
-        "An interactive, web-based technical presentation and slide delivery platform hosted at ppt.budeglobal.in. A curated, version-controlled collection of slide decks and architecture walkthroughs covering enterprise tech topics and engineering patterns for the BUDE Global Enterprise team.",
-      technologies: ["Slidev", "Markdown", "Next.js", "Linux systemd", "Cloudflare Tunnels"],
+        "A presentations site where every slide deck is a JSON file checked against a schema before it ships. It started on Reveal.js and is now a Next.js static site that exports any deck to PowerPoint, PDF or Word.",
+      technologies: ["Next.js 15", "React 19", "TypeScript", "Zod", "pptxgenjs", "Cloudflare Pages"],
       links: [
         {
           type: "Case Study",
@@ -722,7 +565,6 @@ export const DATA = {
       href: "https://journalpaper.psgrkcw.ac.in/index.php/aar-psgrkcw",
       dates: "Oct 2024 - Nov 2025",
       active: true,
-      featured: true,
       role: "Implementation & administration - OJS deployment, editorial workflow",
       description:
         "Implemented a complete Journal Management System for PSGR Krishnammal College for Women (Annals of Arts Research) supporting the full editorial workflow - submission, peer review, editorial decisions, and publication with author/reviewer/editor role-based access. Deployed end-to-end on a secure Linux server and trained editorial staff.",
@@ -747,7 +589,6 @@ export const DATA = {
       href: "http://glpi.grgeducation.com/",
       dates: "Oct 2024 - Nov 2025",
       active: true,
-      featured: true,
       role: "Implementation & customization - deployment, agents, dashboards",
       description:
         "Customized and deployed GLPI (open-source IT asset management) to automate inventory tracking across 1800+ systems with real-time updates, FusionInventory auto-discovery across departments, helpdesk ticketing integrated with asset records, and custom dashboards for institutional reporting at GRG Education.",
@@ -780,23 +621,15 @@ export const DATA = {
       video: "",
     },
     {
-      title: "AWS-SW01-PROJ-0001 - Jewellery RFID Management Suite",
+      title: "Jewellery RFID Management Suite",
       href: "",
       dates: "Oct 2024 - Jan 2025",
       active: false,
-      featured: true,
       // First freelance project - anonymized description, no public source
-      role: "Lead Developer - WPF desktop client, RFID Reader SDK, high-speed scanning",
+      role: "Lead Developer - WPF desktop client, RFID Reader SDK, back-office integration",
       description:
-        "High-throughput desktop ERP system for end-to-end jewellery management using RFID—capable of bulk scanning 100+ tags/second simultaneously. Features real-time stock valuation, inter-branch transfers, anti-theft security triggers, and direct serial communication with RFID reader hardware via SDK.",
-      technologies: [
-        "C#",
-        "WPF",
-        ".NET Framework 4.7.2",
-        "Material Design in XAML",
-        "RFID Reader SDK",
-        "MSSQL",
-      ],
+        "Windows app for counting, tagging and moving jewellery with UHF RFID, built around the reader vendor's own tool. Adds branch sign-in, licensing, anti-theft alerts, audits, and inter-branch transfers checked tag by tag against the back office.",
+      technologies: ["C#", "WPF", ".NET Framework 4.7.2", "Material Design in XAML", "RFID Reader SDK", "REST APIs"],
       links: [
         {
           type: "Case Study",
@@ -848,8 +681,8 @@ export const DATA = {
       dates: "Aug 2023 - Dec 2023",
       active: false,
       description:
-        "Desktop kiosk application that automates library fine collection using RFID technology, with the Razor payment gateway integrated for secure real-time fine payments and MSSQL for transactions and user details.",
-      technologies: ["C#", ".NET", "RFID", "Razor Payment Gateway", "MSSQL"],
+        "A working prototype of a self-service kiosk for overdue library fines. A patron scans an ID card, pays through a Razorpay QR code made for exactly that fine, and the kiosk confirms the payment itself. Built at 2CQR and written up as my MCA mini project; it never ran at a library.",
+      technologies: ["C#", "WinForms", "Razorpay QR Codes API", "MySQL", "MSSQL", "Koha"],
       links: [
         {
           type: "Case Study",
@@ -923,105 +756,34 @@ export const DATA = {
       href: "",
     },
   ],
-  hackathons: [
-    {
-      title: "Inter-College Coding Hackathon",
-      dates: "2023",
-      location: "Sri Ramakrishna Mission Vidyalaya College of Arts and Science, Coimbatore",
-      description:
-        "Competed in an inter-college coding hackathon during my MCA, building a working solution under tight deadlines and securing an overall 2nd place finish.",
-      image: "",
-      links: [] as HackathonLink[],
-    },
-    {
-      title: "Inter-College PyGame Development Hackathon",
-      dates: "2022",
-      location: "Sri Ramakrishna Mission Vidyalaya College of Arts and Science, Coimbatore",
-      description:
-        "Designed and built a playable game with Python and PyGame during my undergraduate studies, competing against teams from colleges across the region.",
-      image: "",
-      links: [] as HackathonLink[],
-    },
-    {
-      title: "Inter-College PyGame Development Hackathon",
-      dates: "2021",
-      location: "Sri Ramakrishna Mission Vidyalaya College of Arts and Science, Coimbatore",
-      description:
-        "My first inter-college hackathon - developed a game prototype in PyGame as an undergraduate, learning rapid prototyping and teamwork under time pressure.",
-      image: "",
-      links: [] as HackathonLink[],
-    },
-  ],
+  // Home page highlights. The /credentials page lists the courses below in full.
   certifications: [
+    {
+      title: "2nd Place, Inter-College Coding Hackathon",
+      issuer: "Sri Ramakrishna Mission Vidyalaya College of Arts and Science",
+      date: "2023",
+      image: "/logos/srmvcas.webp",
+    },
     {
       title: "NCC - B & C Certificates",
       issuer: "NCC India",
       date: "2019 - 2022",
       image: "/certificates/ncc.webp",
-      href: "",
     },
     {
-      title: "ChatGPT for Everyone",
-      issuer: "GUVI",
-      date: "Dec 2023",
-      image: "/certificates/chatgpt.webp",
-      href: "",
+      title: "Getting started with Azure IoT Hub",
+      issuer: "Coursera",
+      date: "Jun 2025",
+      image: "",
     },
     {
       title: "Programming Using Python",
-      issuer: "GUVI",
-      date: "Dec 2023",
+      issuer: "HCL GUVI",
+      date: "Feb 2022",
       image: "/certificates/python.webp",
-      href: "",
-    },
-    {
-      title: "Game Development using PyGame",
-      issuer: "GUVI",
-      date: "Mar 2024",
-      image: "/certificates/PyGame.webp",
-      href: "",
     },
   ],
   credentials: [
-    {
-      title: "Business Analysis: Process Modeling & Requirements Gathering",
-      issuer: "Coursera",
-      date: "Oct 2025",
-      credentialId: "CGIKMZS8MHJ6",
-      href: "https://coursera.org/verify/CGIKMZS8MHJ6",
-      skills: ["Business Analysis", "Process Modeling", "Requirements Gathering"],
-      highlights: [
-        "Analyze business processes and capture functional and non-functional requirements",
-        "Define process flows, workflows, and organizational context maps",
-        "Break down business challenges into structured technical requirements"
-      ]
-    },
-    {
-      title: "Build a Full Website using WordPress",
-      issuer: "Coursera",
-      date: "Jun 2025",
-      credentialId: "RVG4A9WMXIVH",
-      href: "https://coursera.org/verify/RVG4A9WMXIVH",
-      skills: ["WordPress", "Web Development", "Content Management System (CMS)"],
-      highlights: [
-        "Create a new website for development in WordPress",
-        "Edit webpage content, links, and images",
-        "Add and organize widgets to a webpage"
-      ]
-    },
-    {
-      title: "Introduction to CRM with HubSpot",
-      issuer: "Coursera",
-      date: "Jun 2025",
-      credentialId: "ES9TISSOMI6E",
-      href: "https://coursera.org/verify/ES9TISSOMI6E",
-      skills: ["HubSpot", "CRM", "Sales Operations", "Marketing Automation"],
-      highlights: [
-        "Create and edit new and existing contacts",
-        "Create a deal and move contacts through the sales pipeline",
-        "Create a marketing email and customize a report dashboard"
-      ]
-    },
     {
       title: "Getting started with Azure IoT Hub",
       issuer: "Coursera",
@@ -1036,142 +798,16 @@ export const DATA = {
       ]
     },
     {
-      title: "Build your business brand using Canva",
+      title: "Business Analysis: Process Modeling & Requirements Gathering",
       issuer: "Coursera",
-      date: "Jun 2025",
-      credentialId: "HAJHMVLCCLQ8",
-      href: "https://coursera.org/verify/HAJHMVLCCLQ8",
-      skills: ["Brand Strategy", "Canva", "Graphic Design"],
+      date: "Oct 2025",
+      credentialId: "CGIKMZS8MHJ6",
+      href: "https://coursera.org/verify/CGIKMZS8MHJ6",
+      skills: ["Business Analysis", "Process Modeling", "Requirements Gathering"],
       highlights: [
-        "Find out why it's important to build a brand and learn how you can do it using Canva",
-        "Create your logo and learn how to reach the right audience"
-      ]
-    },
-    {
-      title: "Get Started with HubSpot",
-      issuer: "Coursera",
-      date: "Jun 2025",
-      credentialId: "PFNFPRLC3234",
-      href: "https://coursera.org/verify/PFNFPRLC3234",
-      skills: ["HubSpot", "Sales Integrations", "Customer Communication"],
-      highlights: [
-        "Set up a contact and learn about the email and phone integrations with HubSpot",
-        "Learn about the conversations and Marketing options on HubSpot",
-        "View reports and use the top icon choices in HubSpot"
-      ]
-    },
-    {
-      title: "Automate tasks and processes with Jira",
-      issuer: "Coursera",
-      date: "Jun 2025",
-      credentialId: "53UUAQA153X0",
-      href: "https://coursera.org/verify/53UUAQA153X0",
-      skills: ["Jira", "Process Automation", "Agile Project Management"],
-      highlights: [
-        "Create automation rules with Jira using triggers, conditions and events",
-        "Automate business processes and completion tracking by adding sub-tasks and updating field values",
-        "Use branches and smart values to manage dependencies and email communication"
-      ]
-    },
-    {
-      title: "Improve your productivity and performance with Canva",
-      issuer: "Coursera",
-      date: "Jul 2025",
-      credentialId: "1RXR00BAKOET",
-      href: "https://coursera.org/verify/1RXR00BAKOET",
-      skills: ["Canva", "Productivity Design", "Workflow Optimization"],
-      highlights: [
-        "Create and design a digital bullet journal page with Canva",
-        "Edit a template in Canva to create digital daily routine page",
-        "Share, save and organize your Canva projects"
-      ]
-    },
-    {
-      title: "Use Canva to Design Digital Course Collateral",
-      issuer: "Coursera",
-      date: "Aug 2025",
-      credentialId: "59NP1YHOLYL7",
-      href: "https://coursera.org/verify/59NP1YHOLYL7",
-      skills: ["Canva", "Educational Collateral", "Interactive PDFs"],
-      highlights: [
-        "Use features in Canva",
-        "Use design tools to create digital course collateral",
-        "Create a fillable PDF"
-      ]
-    },
-    {
-      title: "Small Business Marketing Using YouTube",
-      issuer: "Coursera",
-      date: "Aug 2025",
-      credentialId: "01ITGDQNDW7U",
-      href: "https://coursera.org/verify/01ITGDQNDW7U",
-      skills: ["YouTube Marketing", "Digital Branding", "Content Creation"],
-      highlights: [
-        "How to create a YouTube channel",
-        "How to use YouTube to promote your small business"
-      ]
-    },
-    {
-      title: "Google Ads for Beginners",
-      issuer: "Coursera",
-      date: "Aug 2025",
-      credentialId: "PA7E77KFJXBJ",
-      href: "https://coursera.org/verify/PA7E77KFJXBJ",
-      skills: ["Google Ads", "Search Engine Marketing (SEM)", "Campaign Optimization"],
-      highlights: [
-        "Create a Google Ads account and set up first campaign structure",
-        "Create ad groups, do keyword research, set up audience targeting, and write ads",
-        "Learn how to use the tools and settings available to optimize campaigns and make them profitable"
-      ]
-    },
-    {
-      title: "Organic Marketing: Facebook Groups For Small Businesses",
-      issuer: "Coursera",
-      date: "Aug 2025",
-      credentialId: "52GUBUMFX432",
-      href: "https://coursera.org/verify/52GUBUMFX432",
-      skills: ["Facebook Marketing", "Organic Outreach", "Community Management"],
-      highlights: [
-        "Create a client profile & Develop an attractive Facebook account",
-        "Target and Leverage Facebook groups & their netiquette",
-        "Construct an action plan"
-      ]
-    },
-    {
-      title: "Introduction to Project Management with ClickUp",
-      issuer: "Coursera",
-      date: "Aug 2025",
-      credentialId: "VA45QR2U5QR9",
-      href: "https://coursera.org/verify/VA45QR2U5QR9",
-      skills: ["ClickUp", "Project Management", "Team Collaboration"],
-      highlights: [
-        "Create a ClickUp account and familiarize yourself with the layout and organization of ClickUp",
-        "Edit and explore lists and tasks and create new spaces, folders, and tasks",
-        "Create reminders, notes, documents, and audio clips and learn how to utilize the communication features of ClickUp"
-      ]
-    },
-    {
-      title: "Getting Started with Microsoft PowerPoint",
-      issuer: "Coursera",
-      date: "Aug 2025",
-      credentialId: "3K2FC4091FVI",
-      href: "https://coursera.org/verify/3K2FC4091FVI",
-      skills: ["Presentation Design", "Microsoft PowerPoint"],
-      highlights: [
-        "Set up a slideshow presentation utilizing the tools and commands in PowerPoint"
-      ]
-    },
-    {
-      title: "Create Animated Social Media Posts using Canva",
-      issuer: "Coursera",
-      date: "Aug 2025",
-      credentialId: "TOAT80G5R4XB",
-      href: "https://coursera.org/verify/TOAT80G5R4XB",
-      skills: ["Canva", "Social Media Design", "Animation Concepts"],
-      highlights: [
-        "Develop a new animated social media post using Canva",
-        "Utilize the elements tool to create a background for a social media post",
-        "Prepare an animated social media post using the text tool in Canva"
+        "Analyze business processes and capture functional and non-functional requirements",
+        "Define process flows, workflows, and organizational context maps",
+        "Break down business challenges into structured technical requirements"
       ]
     },
     {
@@ -1188,14 +824,16 @@ export const DATA = {
       ]
     },
     {
-      title: "ChatGPT for Everyone",
-      issuer: "HCL GUVI",
-      date: "Dec 2023",
-      credentialId: "C15iU93s57202Jp0R7",
-      href: "https://www.guvi.in/certificate?id=C15iU93s57202Jp0R7",
-      skills: ["Problem Solving", "AI Prompting", "ChatGPT"],
+      title: "Automate tasks and processes with Jira",
+      issuer: "Coursera",
+      date: "Jun 2025",
+      credentialId: "53UUAQA153X0",
+      href: "https://coursera.org/verify/53UUAQA153X0",
+      skills: ["Jira", "Process Automation", "Agile Project Management"],
       highlights: [
-        "Learned how to leverage large language models and prompt design to automate daily tasks and solve complex engineering problems."
+        "Create automation rules with Jira using triggers, conditions and events",
+        "Automate business processes and completion tracking by adding sub-tasks and updating field values",
+        "Use branches and smart values to manage dependencies and email communication"
       ]
     },
     {
@@ -1219,6 +857,6 @@ export const DATA = {
       highlights: [
         "Developed structured interactive game loops, handled collision detection, frame rate rendering, and asset state management."
       ]
-    }
+    },
   ],
 } as const;
