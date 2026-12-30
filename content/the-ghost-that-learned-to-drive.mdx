@@ -1,0 +1,168 @@
+---
+title: "The Ghost That Learned to Drive"
+publishedAt: "2026-12-30"
+summary: "How I connected an ESP32-S3-BOX-3 to a Jetson and a six-wheel rover, and what a wheels-raised test taught me about voice commands and emergency stops."
+image: "/blog/the-ghost-that-learned-to-drive/ghost-moods.png"
+---
+
+There is a ghost on my desk.
+
+It lives in an ESP32-S3-BOX-3, a small box with a screen, a speaker and microphones. It tells me when to drink water. It sits inside a ring while I focus. If I poke it too often, it gets angry.
+
+This week it learned to drive.
+
+---
+
+## What the Ghost Does
+
+It is called Ghost Companion. It is our entry for [Build with Codex](https://www.geeksforgeeks.org/build-with-codex), a contest by GeeksforGeeks with OpenAI. There is a [page with its screens](https://ghost.budeglobal.in) and a [build log](https://github.com/aravind-govindhasamy/gfg-codex-build-log).
+
+Most of it works without a network:
+
+- reminders for water, meals, a walk and tidying up
+- focus sessions of 15 to 60 minutes
+- 359 phrases it recognises on the box itself
+- 1,250 recorded lines, so it does not have to generate a voice
+
+The picture at the top is drawn on a PC by the firmware's own drawing code. It is not a photo.
+
+---
+
+## The Part That Needs a Jetson
+
+Ask it something that is not one of its phrases, and the recording goes to a Jetson Orin NX on the same network.
+
+Whisper turns it into text. Qwen3-VL-4B writes the answer. Piper speaks it.
+
+No paid service is involved. In four test questions, sent from a PC, the answer took 3.3 to 4.6 seconds.
+
+The model can also do things: change the light in its little simulated room, set the volume, start a timer.
+
+At first it sometimes said it had changed something, with no such action in the reply.
+
+The fix was the order. The reply is JSON, and the answer text came first. Now the actions come first and the sentence comes after. With that and a few examples, 22 of 23 typed requests gave the expected actions.
+
+Decide first. Talk later.
+
+---
+
+## The Dashboard
+
+The ghost has a second home, in [Circuit Digest Cloud](/case-studies/circuit-digest-cloud). I work on that platform, so this was also a way to be its user for a few days.
+
+The box and the rover are two devices on one dashboard:
+
+- **Controls:** light brightness and colour, room scenes, fan speed, volume, and the brightness of the box's own screen
+- **My day:** minutes of focus today, the streak, glasses of water
+- **The box:** touches, movements, how loud the room is, Wi-Fi signal
+- **The rover:** position, GNSS quality, speed of the left and right wheels, route status
+- **A map:** the rover's track, from GeoLinker
+
+The room is only a drawing on the box's screen. No real lamp is switched. The messages are real.
+
+A slider shows what I asked for. That is not proof that anything happened. So the box answers every change with the state of its whole room, and only that answer counted in my tests.
+
+The platform's AI assistant can use the same controls. I asked it to turn on the room light. One second later the box reported the light on.
+
+The rover only reports. Nothing in the cloud can move it.
+
+Two things I learned as a user:
+
+- **One message, not twenty.** The rover has about twenty readings. Sent one by one, the broker kept dropping the connection. Sent together every five seconds, it took all 21.
+- **"No readings yet" can mean the wrong device.** The rover's widgets stayed empty while the cloud was accepting its readings. Each device has its own variables, and a widget shows only the device it is tied to.
+
+---
+
+## Wednesday: The Rover
+
+We have a six-wheel rover, a Waveshare UGV02. It carries a Quectel LG290P, a GNSS receiver that can use RTK corrections. A colleague wrote its firmware.
+
+The box could have talked to the wheels directly. I did not want that.
+
+There is already a browser game that can drive the real rover, with an emergency stop, a speed limit and a battery check. So the ghost asks the game, and the game drives. Whatever stops the game stops the ghost as well.
+
+![Two screens drawn on a PC: the ghost with an arrow and the line "Rover: Forward, 0.20 m/s, Touch me to stop it", and the Rover page with a large STOP button, battery and position](/blog/the-ghost-that-learned-to-drive/rover-screens.png)
+
+These two are drawn on a PC as well, with example values.
+
+“Rover forward” requests about half a metre of travel. “Rover left” requests a turn of about 45 degrees. Each command ends in a stop. We tested both with the wheels raised, so these are targets. We haven’t measured them on the floor.
+
+The ghost speaks only after the rover has answered. It should not say "going" when the rover said no.
+
+I also tried speaking to the game through the laptop. I said "Move forward". It understood "follow me".
+
+The rover did not move. It works now.
+
+---
+
+## Two Holes in the Stop Button
+
+The game has an emergency stop, and a test for it. The test failed now and then, when the PC was busy.
+
+It is easy to call that a flaky test.
+
+It was not only the test.
+
+- **A move already on its way.** If a move command was in flight when the stop was pressed, it could arrive after the stop. Now the stop is sent again.
+- **A move that came back.** A move cut short by the stop could continue when the stop was released. Now it does not.
+
+Both versions of the game pass all 24 checks, also on a busy PC.
+
+A stop button that works almost every time is not a stop button.
+
+---
+
+## The Red Button
+
+The support page used to open a card with phone numbers. I replaced it with one large red button.
+
+![The SOS page in three states: ready, not sent yet but still trying, and sent](/blog/the-ghost-that-learned-to-drive/sos-page.png)
+
+Press it, and the box sets one variable, `alarm-1`, in Circuit Digest Cloud. An automation there can pass it on by WhatsApp, SMS or email.
+
+The word SENT was the part to get right. It appears only when the cloud has confirmed the alert. Until then the page says "Not sent yet, still trying".
+
+That confirmation tells me the cloud accepted the alert. A separate automation handles delivery, and I haven’t tested a real SOS message.
+
+It needs Wi-Fi and power. It does not replace a phone call.
+
+---
+
+## Two Games on the Side
+
+The rover game has a simulator and an arcade with 100 levels. No rover needed.
+
+I captured both games in a browser with the rover, camera and Jetson disconnected.
+
+![A tank battle in the browser: a green yard with walls, barrels, two red enemy tanks and a small map](/blog/the-ghost-that-learned-to-drive/arcade-battle.png)
+
+The other one is a plane game. The box can be its controller: tilt to steer, hold the screen to fire. I have not played it with the box yet.
+
+![The plane game: a small plane over the sea at sunset with two enemy planes ahead, one of them inside the sight](/blog/the-ghost-that-learned-to-drive/plane-game.png)
+
+Its idea comes from [Skyflight Dogfight by Schematik](https://www.schematik.io/projects/skyflight-dogfight-game-axtz).
+
+---
+
+## What I Have Not Tested
+
+The rover has driven by voice with its wheels off the ground. "Rover stop" worked, and so did touching the ghost's face.
+
+That is all it has done.
+
+It has not driven on the floor. Going home by GNSS has only run against a simulated rover, because the real receiver has not reached an RTK fix yet. It drives home in a straight line and does not see obstacles, so that test needs open ground and somebody walking beside it.
+
+---
+
+## Where Things Stand
+
+- **Box:** ESP32-S3-BOX-3, ESP-IDF 5.5.6, 1,250 recordings and 359 phrases
+- **Brain:** Jetson Orin NX 8GB with Whisper, Qwen3-VL-4B and Piper
+- **Cloud:** two devices on one Circuit Digest Cloud dashboard, with a GeoLinker map
+- **Rover:** Waveshare UGV02 with a Quectel LG290P, driven by voice with the wheels up
+- **SOS page:** on the box, not pressed for real yet
+- **Next:** mount the box and the camera on the rover, then the floor, then outdoors
+
+The ghost used to tell me to go for a walk.
+
+Soon it may come along.

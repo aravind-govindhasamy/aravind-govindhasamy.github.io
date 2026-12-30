@@ -218,6 +218,24 @@ I'm now doing a part-time PhD on RFID-enabled systems. You can read the [case st
   // "featured" projects show on the home page; /projects lists them all, in this order.
   projects: [
     {
+      title: "Ghost Companion",
+      href: "https://ghost.budeglobal.in/",
+      dates: "Dec 2026",
+      active: true,
+      featured: true,
+      role: "ESP32 companion, Jetson voice pipeline and rover integration",
+      description:
+        "A desk companion that understands 359 phrases offline and sends open-ended questions to a Jetson Orin NX. I connected it to a six-wheel rover through Rover Lab, keeping the game’s emergency stop and speed limit in the loop. We tested voice commands and touch-to-stop with the wheels off the ground. The website walks through 46 screens across two builds.",
+      technologies: ["ESP32-S3", "ESP-IDF", "Jetson Orin NX", "Whisper", "Qwen3-VL", "Piper", "MQTT", "React"],
+      links: [
+        { type: "Build story", href: "/blog/the-ghost-that-learned-to-drive/", icon: <NotebookIcon className="size-3" /> },
+        { type: "Website", href: "https://ghost.budeglobal.in/", icon: <Icons.globe className="size-3" /> },
+        { type: "Build log", href: "https://github.com/aravind-govindhasamy/gfg-codex-build-log", icon: <FolderGit2Icon className="size-3" /> },
+      ],
+      image: "/blog/the-ghost-that-learned-to-drive/rover-screens.png",
+      video: "",
+    },
+    {
       title: "Circuit Digest Cloud - IoT Platform",
       href: "https://www.circuitdigest.cloud/",
       dates: "Dec 2025 - Present",
