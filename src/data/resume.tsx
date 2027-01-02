@@ -310,12 +310,12 @@ I'm now doing a part-time PhD on RFID-enabled systems. You can read the [case st
         },
         {
           type: "Download APK",
-          href: "https://github.com/BUDEGlobalEnterprise/bude-suite/releases/tag/v2026.9.1",
+          href: "https://github.com/budeglobal/bude-suite/releases/tag/v2026.9.1",
           icon: <Icons.download className="size-3" />,
         },
         {
           type: "Backend Source",
-          href: "https://github.com/BUDEGlobalEnterprise/bude-suite",
+          href: "https://github.com/budeglobal/bude-suite",
           icon: <Icons.github className="size-3" />,
         },
       ],
@@ -543,7 +543,7 @@ I'm now doing a part-time PhD on RFID-enabled systems. You can read the [case st
         },
         {
           type: "Source",
-          href: "https://github.com/BUDEGlobalEnterprise/bude-global-neuro-chain-react",
+          href: "https://github.com/budeglobal/bude-global-neuro-chain-react",
           icon: <Icons.github className="size-3" />,
         },
       ],
@@ -571,7 +571,7 @@ I'm now doing a part-time PhD on RFID-enabled systems. You can read the [case st
         },
         {
           type: "Source",
-          href: "https://github.com/BUDEGlobalEnterprise/bude-global-tech-presentations",
+          href: "https://github.com/budeglobal/bude-global-tech-presentations",
           icon: <Icons.github className="size-3" />,
         },
       ],
@@ -750,7 +750,7 @@ I'm now doing a part-time PhD on RFID-enabled systems. You can read the [case st
       dates: "Jul 2025 – Aug 2025",
       description:
         "Batch utilities that back up many MySQL or SQL Server databases across servers: settings in a .env file, timestamped dumps, optional 7-Zip compression, clean-up of old backups, activity and error logs, scheduled with Task Scheduler.",
-      href: "https://github.com/BUDEGlobalEnterprise/MySQL-Auto-Backup-Script",
+      href: "https://github.com/budeglobal/MySQL-Auto-Backup-Script",
     },
     {
       title: "ERPNext and RFID for plant nurseries",
@@ -764,7 +764,7 @@ I'm now doing a part-time PhD on RFID-enabled systems. You can read the [case st
       dates: "Nov 2025",
       description:
         "Researched smart-home and wearable projects for Espressif's ESP32-S3-BOX-3, each with its core features, integrations and the analytics it would produce.",
-      href: "https://github.com/BUDEGlobalEnterprise/BUDE-ESP32-S3-BOX-3-Projects",
+      href: "https://github.com/budeglobal/BUDE-ESP32-S3-BOX-3-Projects",
     },
     {
       title: "3D vault: CAD and printing experiments",
